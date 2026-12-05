@@ -1,6 +1,6 @@
 {
   "hero": {
-    "backgroundImage": "https://readdy.ai/api/search-image?query=Professional%20African%20Canadian%20business%20team%20collaborating%20in%20modern%20conference%20room%20with%20natural%20lighting%2C%20Black%20professionals%20in%20strategic%20planning%20meeting%2C%20brown-skinned%20multicultural%20team%20working%20together%2C%20diverse%20African%20descent%20professionals%2C%20clean%20minimalist%20corporate%20environment%2C%20left%20side%20has%20subtle%20gradient%20overlay%20for%20text%20readability&width=1920&height=1080&seq=hero-bg-african-canadian&orientation=landscape",
+    "backgroundImage": "https://readdy.ai/api/search-image?query=Professional%20African%20Canadian%20business%20team%20collaborating%20in%20modern%20conference%20room%20with%20natural%20lighting%2C%20Black%20professionals%20in%20strategic%20planning%20meeting%2C%20brown-skinned%20multicultural%20team%20working%20together%2C%20African%20descent%20professionals%2C%20clean%20minimalist%20corporate%20environment%2C%20left%20side%20has%20subtle%20gradient%20overlay%20for%20text%20readability&width=1920&height=1080&seq=hero-bg-african-canadian&orientation=landscape",
     "text": "Bilingual Capacity Building Excellence",
     "title": "KNOWLEDGE WITHOUT",
     "label": "BORDERS",
@@ -33,7 +33,7 @@
       "description": "Comprehensive strategic planning services that focus on three fundamental questions: What does your organization want to do? How will it achieve its goals? What impact will success create? Our process involves developing vision, mission, values, programs, SWOT analysis, and strategic priorities with a complete implementation roadmap.",
       "icon": "ri-roadmap-line",
       "color": "blue",
-      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20strategic%20planning%20workshop%20with%20Black%20professionals%20around%20conference%20table%20reviewing%20organizational%20roadmap%2C%20brown-skinned%20diverse%20team%20members%2C%20modern%20office%20setting%2C%20collaborative%20planning%20session%2C%20professional%20business%20environment&width=600&height=400&seq=service-strategic-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20strategic%20planning%20workshop%20with%20Black%20professionals%20around%20conference%20table%20reviewing%20organizational%20roadmap%2C%20brown-skinned%20Black%20team%20members%2C%20modern%20office%20setting%2C%20collaborative%20planning%20session%2C%20professional%20business%20environment&width=600&height=400&seq=service-strategic-african&orientation=landscape"
     },
     {
       "title": "Monitoring & Evaluation Frameworks",
@@ -54,7 +54,7 @@
       "description": "Comprehensive HR solutions including recruitment policies, performance evaluation systems, and essential organizational procedures. We help develop robust governance structures, clear operational procedures, and personnel policies that create transparency, accountability, and organizational efficiency.",
       "icon": "ri-team-line",
       "color": "orange",
-      "image": "https://readdy.ai/api/search-image?query=African%20descent%20HR%20professionals%20conducting%20employee%20training%20session%2C%20Black%20team%20members%20in%20diverse%20workplace%2C%20brown-skinned%20professionals%20in%20development%20session%2C%20modern%20office%20environment%2C%20collaborative%20team%20building&width=600&height=400&seq=service-hr-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20descent%20HR%20professionals%20conducting%20employee%20training%20session%2C%20Black%20team%20members%20in%20Black%20workplace%2C%20brown-skinned%20professionals%20in%20development%20session%2C%20modern%20office%20environment%2C%20collaborative%20team%20building&width=600&height=400&seq=service-hr-african&orientation=landscape"
     },
     {
       "title": "Financial Service Support",
@@ -75,7 +75,7 @@
       "description": "Comprehensive job preparation programs designed to enhance employability and career development. Our training covers resume writing, interview skills, workplace communication, professional development, and career planning to help individuals successfully enter or advance in the workforce.",
       "icon": "ri-briefcase-line",
       "color": "red",
-      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20employment%20readiness%20workshop%20with%20Black%20participants%2C%20brown-skinned%20diverse%20job%20seekers%20in%20training%20session%2C%20professional%20development%2C%20modern%20training%20facility%2C%20career%20preparation%20program&width=600&height=400&seq=service-employment-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20employment%20readiness%20workshop%20with%20Black%20participants%2C%20brown-skinned%20Black%20job%20seekers%20in%20training%20session%2C%20professional%20development%2C%20modern%20training%20facility%2C%20career%20preparation%20program&width=600&height=400&seq=service-employment-african&orientation=landscape"
     },
     {
       "title": "Business Plan Development",
@@ -116,7 +116,7 @@
         "Risk Management",
         "Leadership Development"
       ],
-      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20professional%20board%20meeting%20with%20Black%20directors%20around%20conference%20table%2C%20brown-skinned%20diverse%20board%20members%20in%20governance%20training%20session%2C%20modern%20boardroom%2C%20collaborative%20leadership%20development&width=600&height=400&seq=training-board-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20professional%20board%20meeting%20with%20Black%20directors%20around%20conference%20table%2C%20brown-skinned%20Black%20board%20members%20in%20governance%20training%20session%2C%20modern%20boardroom%2C%20collaborative%20leadership%20development&width=600&height=400&seq=training-board-african&orientation=landscape"
     },
     {
       "title": "Strategic Planning & Implementation",
@@ -129,7 +129,7 @@
         "Performance Monitoring",
         "Change Management"
       ],
-      "image": "https://readdy.ai/api/search-image?query=African%20descent%20strategic%20planning%20workshop%20with%20Black%20facilitator%20and%20diverse%20team%20members%2C%20brown-skinned%20professionals%20in%20collaborative%20planning%20session%2C%20modern%20training%20facility%2C%20professional%20development&width=600&height=400&seq=training-strategic-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20descent%20strategic%20planning%20workshop%20with%20Black%20facilitator%20and%20Black%20team%20members%2C%20brown-skinned%20professionals%20in%20collaborative%20planning%20session%2C%20modern%20training%20facility%2C%20professional%20development&width=600&height=400&seq=training-strategic-african&orientation=landscape"
     },
     {
       "title": "Financial Management & Budgeting",
@@ -168,7 +168,7 @@
         "Professional Networking",
         "Career Planning"
       ],
-      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20employment%20readiness%20training%20with%20Black%20participants%20in%20professional%20development%20workshop%2C%20brown-skinned%20diverse%20job%20seekers%20in%20preparation%20session%2C%20modern%20training%20facility&width=600&height=400&seq=training-employment-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20employment%20readiness%20training%20with%20Black%20participants%20in%20professional%20development%20workshop%2C%20brown-skinned%20Black%20job%20seekers%20in%20preparation%20session%2C%20modern%20training%20facility&width=600&height=400&seq=training-employment-african&orientation=landscape"
     },
     {
       "title": "Human Resources & Policy Development",
@@ -205,12 +205,12 @@
     {
       "title": "Strategic Planning Workshop",
       "description": "Successful 3-day strategic planning session with local nonprofit",
-      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20professional%20workshop%20session%20with%20Black%20participants%2C%20brown-skinned%20diverse%20team%20in%20strategic%20planning%20meeting%2C%20facilitator%20presenting%2C%20collaborative%20environment%2C%20modern%20conference%20room&width=400&height=300&seq=gallery-1-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20Canadian%20professional%20workshop%20session%20with%20Black%20participants%2C%20brown-skinned%20Black%20team%20in%20strategic%20planning%20meeting%2C%20facilitator%20presenting%2C%20collaborative%20environment%2C%20modern%20conference%20room&width=400&height=300&seq=gallery-1-african&orientation=landscape"
     },
     {
       "title": "Board Training Program",
       "description": "Comprehensive board governance training for community organization",
-      "image": "https://readdy.ai/api/search-image?query=African%20descent%20board%20meeting%20training%20session%2C%20Black%20professional%20facilitator%2C%20brown-skinned%20diverse%20board%20members%2C%20governance%20workshop%2C%20modern%20meeting%20room&width=400&height=300&seq=gallery-2-african&orientation=landscape"
+      "image": "https://readdy.ai/api/search-image?query=African%20descent%20board%20meeting%20training%20session%2C%20Black%20professional%20facilitator%2C%20brown-skinned%20Black%20board%20members%2C%20governance%20workshop%2C%20modern%20meeting%20room&width=400&height=300&seq=gallery-2-african&orientation=landscape"
     },
     {
       "title": "Policy Development Success",

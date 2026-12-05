@@ -1,6 +1,6 @@
 {
   "hero": {
-    "backgroundImage": "https://readdy.ai/api/search-image?query=Professional%20diverse%20African%20Canadian%20business%20team%20in%20modern%20office%20environment%2C%20Black%20professionals%20collaborating%2C%20multicultural%20African%20descent%20team%20members%2C%20organizational%20development%20consultants%2C%20clean%20corporate%20setting%2C%20natural%20lighting%2C%20brown%20skin%20professionals&width=1920&height=1080&seq=about-hero-bg-v2&orientation=landscape",
+    "backgroundImage": "https://readdy.ai/api/search-image?query=Professional%20African%20Canadian%20business%20team%20in%20modern%20office%20environment%2C%20Black%20professionals%20collaborating%2C%20multicultural%20African%20descent%20team%20members%2C%20organizational%20development%20consultants%2C%20clean%20corporate%20setting%2C%20natural%20lighting%2C%20brown%20skin%20professionals&width=1920&height=1080&seq=about-hero-bg-v2&orientation=landscape",
     "title": "About Knowledge Without Borders",
     "heading": "Connaissance Sans Frontières",
     "text": "A bilingual consulting firm dedicated to building organizational capacity and removing barriers to success since November 2018"
@@ -14,7 +14,7 @@
     "text4": "To provide capacity-building services that strengthen organizations and empower communities to achieve sustainable growth and meaningful impact.",
     "subheading2": "Our Vision",
     "text5": "A world where organizational excellence is achievable for all, creating stronger communities and lasting positive change.",
-    "image": "https://readdy.ai/api/search-image?query=Modern%20professional%20office%20building%20exterior%20with%20African%20Canadian%20professionals%20entering%2C%20corporate%20headquarters%2C%20business%20consulting%20firm%2C%20diverse%20Black%20professionals%2C%20clean%20architecture%2C%20professional%20environment%2C%20natural%20lighting%2C%20contemporary%20design&width=600&height=500&seq=company-building-v2&orientation=landscape",
+    "image": "https://readdy.ai/api/search-image?query=Modern%20professional%20office%20building%20exterior%20with%20African%20Canadian%20professionals%20entering%2C%20corporate%20headquarters%2C%20business%20consulting%20firm%2C%20Black%20professionals%2C%20clean%20architecture%2C%20professional%20environment%2C%20natural%20lighting%2C%20contemporary%20design&width=600&height=500&seq=company-building-v2&orientation=landscape",
     "imageAlt": "Knowledge Without Borders Office",
     "text6": "2018",
     "text7": "Established"
@@ -43,20 +43,20 @@
     {
       "type": "image",
       "title": "Strategic Planning Workshop",
-      "image": "https://readdy.ai/api/search-image?query=Professional%20strategic%20planning%20workshop%20with%20diverse%20African%20Canadian%20participants%2C%20Black%20facilitator%20presenting%2C%20collaborative%20meeting%2C%20African%20descent%20professionals%2C%20modern%20conference%20room%2C%20organizational%20development%20session%2C%20brown%20skin%20professionals&width=400&height=300&seq=about-media-1-v2&orientation=landscape",
+      "image": "https://readdy.ai/api/search-image?query=Professional%20strategic%20planning%20workshop%20with%20African%20Canadian%20participants%2C%20Black%20facilitator%20presenting%2C%20collaborative%20meeting%2C%20African%20descent%20professionals%2C%20modern%20conference%20room%2C%20organizational%20development%20session%2C%20brown%20skin%20professionals&width=400&height=300&seq=about-media-1-v2&orientation=landscape",
       "description": "Intensive strategic planning session with African Canadian Seniors Network"
     },
     {
       "type": "video",
       "title": "Board Governance Training",
-      "thumbnail": "https://readdy.ai/api/search-image?query=Video%20thumbnail%20board%20governance%20training%2C%20African%20Canadian%20facilitator%2C%20diverse%20Black%20board%20members%2C%20governance%20workshop%2C%20brown%20skin%20professionals%2C%20modern%20meeting%20room&width=400&height=225&seq=about-media-2-v2&orientation=landscape",
+      "thumbnail": "https://readdy.ai/api/search-image?query=Video%20thumbnail%20board%20governance%20training%2C%20African%20Canadian%20facilitator%2C%20Black%20board%20members%2C%20governance%20workshop%2C%20brown%20skin%20professionals%2C%20modern%20meeting%20room&width=400&height=225&seq=about-media-2-v2&orientation=landscape",
       "description": "Comprehensive board training program for enhanced governance practices",
       "duration": "8:30"
     },
     {
       "type": "image",
       "title": "Employment Readiness Program",
-      "image": "https://readdy.ai/api/search-image?query=Employment%20readiness%20training%20session%2C%20diverse%20African%20Canadian%20participants%2C%20Black%20professionals%2C%20job%20skills%20workshop%2C%20brown%20skin%20professionals%2C%20professional%20development%2C%20modern%20training%20room&width=400&height=300&seq=about-media-3-v2&orientation=landscape",
+      "image": "https://readdy.ai/api/search-image?query=Employment%20readiness%20training%20session%2C%20African%20Canadian%20participants%2C%20Black%20professionals%2C%20job%20skills%20workshop%2C%20brown%20skin%20professionals%2C%20professional%20development%2C%20modern%20training%20room&width=400&height=300&seq=about-media-3-v2&orientation=landscape",
       "description": "Successful completion of 6-week employment preparation program"
     },
     {
@@ -75,7 +75,7 @@
     {
       "type": "image",
       "title": "Team Building Session",
-      "image": "https://readdy.ai/api/search-image?query=Professional%20team%20building%20workshop%2C%20diverse%20African%20Canadian%20participants%2C%20Black%20professionals%2C%20collaborative%20activities%2C%20brown%20skin%20professionals%2C%20modern%20conference%20room%2C%20organizational%20development&width=400&height=300&seq=about-media-6-v2&orientation=landscape",
+      "image": "https://readdy.ai/api/search-image?query=Professional%20team%20building%20workshop%2C%20African%20Canadian%20participants%2C%20Black%20professionals%2C%20collaborative%20activities%2C%20brown%20skin%20professionals%2C%20modern%20conference%20room%2C%20organizational%20development&width=400&height=300&seq=about-media-6-v2&orientation=landscape",
       "description": "Leadership development program for Great Grace Ministries"
     }
   ],
@@ -137,7 +137,7 @@
     "text4": "Ongoing assessment and continuous improvement throughout implementation",
     "subheading4": "Multiple Delivery Methods",
     "text5": "Workshops, seminars, conferences, and individual/group coaching",
-    "image": "https://readdy.ai/api/search-image?query=Professional%20African%20Canadian%20consulting%20team%20facilitating%20workshop%2C%20Black%20facilitator%2C%20diverse%20African%20descent%20participants%20engaged%20in%20strategic%20planning%2C%20collaborative%20meeting%20environment%2C%20brown%20skin%20professionals%2C%20modern%20conference%20room%2C%20interactive%20session&width=600&height=400&seq=approach-method-v2&orientation=landscape",
+    "image": "https://readdy.ai/api/search-image?query=Professional%20African%20Canadian%20consulting%20team%20facilitating%20workshop%2C%20Black%20facilitator%2C%20African%20descent%20participants%20engaged%20in%20strategic%20planning%2C%20collaborative%20meeting%20environment%2C%20brown%20skin%20professionals%2C%20modern%20conference%20room%2C%20interactive%20session&width=600&height=400&seq=approach-method-v2&orientation=landscape",
     "imageAlt": "Our Consulting Approach"
   },
   "clientCategories": [
