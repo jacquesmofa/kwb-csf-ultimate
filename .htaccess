@@ -1,6 +1,7 @@
 # Knowledge Without Borders — Hostinger settings for the React site.
 
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
 # Slashes are handled below, so a page and a folder can share a name (/giving and /giving/volunteer)
 DirectorySlash Off
 Options -Indexes -MultiViews
@@ -36,18 +37,21 @@ AddType application/manifest+json .webmanifest
   RewriteCond %{REQUEST_FILENAME}/index.html -f
   RewriteRule ^ - [L]
 
-  # Every other address is a page of the React app
-  RewriteRule ^ /index.html [L]
+  # Every page is a real file (built by scripts/prerender.mjs); anything else is a 404
 </IfModule>
 
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml
+  AddOutputFilterByType DEFLATE application/manifest+json text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml
 </IfModule>
 
 <IfModule mod_headers.c>
   # Built files have a fingerprint in their name, so they can be cached for a year
   <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css|woff2?)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # Photos, logos and icons: one week
+  <FilesMatch "\.(webp|png|jpe?g|ico|webmanifest)$">
+    Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
   # Pages are always re-checked, so a new deploy shows up immediately
   <FilesMatch "\.html$">
