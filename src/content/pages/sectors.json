@@ -1,0 +1,138 @@
+{
+  "seo": {
+    "title": {
+      "en": "Sectors we serve | Knowledge Without Borders",
+      "fr": "Secteurs desservis | Connaissance Sans Frontières"
+    },
+    "description": {
+      "en": "Capacity building for non-profits, health and social services, education, government, small and medium businesses and international development.",
+      "fr": "Renforcement des capacités pour les OSBL, la santé et les services sociaux, l’éducation, le gouvernement, les PME et le développement international."
+    },
+    "image": "/media/photos/s-toronto-day.webp"
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Sectors",
+      "fr": "Secteurs"
+    },
+    "title": {
+      "en": "From community groups to government departments.",
+      "fr": "Des groupes communautaires aux ministères."
+    },
+    "lead": {
+      "en": "Our work reaches individuals, non-profits and small-to-medium enterprises across Toronto and beyond. Here is where our experience runs deepest.",
+      "fr": "Notre travail rejoint des particuliers, des organismes sans but lucratif et des petites et moyennes entreprises à Toronto et au-delà. Voici où notre expérience est la plus solide."
+    },
+    "image": "/media/photos/s-toronto-day.webp",
+    "imageAlt": {
+      "en": "The Toronto skyline across the water",
+      "fr": "Le centre-ville de Toronto vu de l’autre côté de l’eau"
+    }
+  },
+  "sectors": [
+    {
+      "title": {
+        "en": "Non-profit & community organizations",
+        "fr": "Organismes sans but lucratif et communautaires"
+      },
+      "image": "/media/photos/s-community-workshop.webp",
+      "text": {
+        "en": "Charities, foundations, cultural associations and community groups that need strong governance, funding and programs.",
+        "fr": "Organismes de bienfaisance, fondations, associations culturelles et groupes communautaires qui ont besoin d’une gouvernance, d’un financement et de programmes solides."
+      },
+      "services": [
+        "strategic-planning",
+        "funding-proposals",
+        "program-evaluation"
+      ]
+    },
+    {
+      "title": {
+        "en": "Health & social services",
+        "fr": "Santé et services sociaux"
+      },
+      "image": "/media/photos/s-coaching.webp",
+      "text": {
+        "en": "Care providers and social service agencies building sound policies, staff capacity and evaluation.",
+        "fr": "Fournisseurs de soins et organismes de services sociaux qui bâtissent des politiques, des compétences et des évaluations solides."
+      },
+      "services": [
+        "human-resources",
+        "program-evaluation",
+        "finance-accounting"
+      ]
+    },
+    {
+      "title": {
+        "en": "Education & training",
+        "fr": "Éducation et formation"
+      },
+      "image": "/media/photos/s-trainer.webp",
+      "text": {
+        "en": "Schools, colleges and training centres planning their growth and measuring results.",
+        "fr": "Écoles, collèges et centres de formation qui planifient leur croissance et mesurent leurs résultats."
+      },
+      "services": [
+        "strategic-planning",
+        "program-evaluation",
+        "translation-interpretation"
+      ]
+    },
+    {
+      "title": {
+        "en": "Government & public sector",
+        "fr": "Gouvernement et secteur public"
+      },
+      "image": "/media/photos/s-board-table.webp",
+      "text": {
+        "en": "Departments and agencies needing bilingual consulting, evaluation and capacity building.",
+        "fr": "Ministères et organismes publics qui ont besoin de conseils bilingues, d’évaluation et de renforcement des capacités."
+      },
+      "services": [
+        "program-evaluation",
+        "translation-interpretation",
+        "strategic-planning"
+      ]
+    },
+    {
+      "title": {
+        "en": "Small & medium businesses",
+        "fr": "Petites et moyennes entreprises"
+      },
+      "image": "/media/photos/s-hero-review.webp",
+      "text": {
+        "en": "Owners who want a solid plan, clean finances and the right people in the right roles.",
+        "fr": "Des propriétaires qui veulent un plan solide, des finances en ordre et les bonnes personnes aux bons postes."
+      },
+      "services": [
+        "business-plans",
+        "finance-accounting",
+        "tax-preparation"
+      ]
+    },
+    {
+      "title": {
+        "en": "International development",
+        "fr": "Développement international"
+      },
+      "image": "/media/photos/s-conference.webp",
+      "text": {
+        "en": "Cross-border projects and partnerships that need planning, monitoring and bilingual communication.",
+        "fr": "Projets et partenariats internationaux qui demandent de la planification, du suivi et une communication bilingue."
+      },
+      "services": [
+        "program-evaluation",
+        "funding-proposals",
+        "translation-interpretation"
+      ]
+    }
+  ],
+  "peopleTitle": {
+    "en": "And individuals, too",
+    "fr": "Et aussi les particuliers"
+  },
+  "people": {
+    "en": "Job seekers, newcomers, professionals planning their next step and families filing their taxes: our training and tax services are open to individuals.",
+    "fr": "Chercheurs d’emploi, nouveaux arrivants, professionnels qui planifient leur prochaine étape et familles qui produisent leur déclaration de revenus : nos services de formation et d’impôt sont ouverts aux particuliers."
+  }
+}

@@ -5,9 +5,50 @@
   "email": "kwb.csfglobal@gmail.com",
   "phone": "(437) 875-8045",
   "socials": [
-    { "name": "Facebook", "url": "https://www.facebook.com/share/p/17fyfJPJaV/", "icon": "ri-facebook-fill" },
-    { "name": "Instagram", "url": "https://instagram.com/kwbcsf", "icon": "ri-instagram-fill" },
-    { "name": "LinkedIn", "url": "https://www.linkedin.com/company/kwbcsf", "icon": "ri-linkedin-fill" },
-    { "name": "X", "url": "https://x.com/kwbcsf", "icon": "ri-twitter-x-fill" }
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/share/p/17fyfJPJaV/"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/kwbcsf"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/kwbcsf"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/kwbcsf"
+    }
+  ],
+  "founded": "2018-11",
+  "phoneLink": "+14378758045",
+  "hours": {
+    "en": "Monday to Friday, 9 am to 5 pm",
+    "fr": "Du lundi au vendredi, de 9 h à 17 h"
+  },
+  "formEndpoint": "https://formspree.io/f/xvglzkwz",
+  "offices": [
+    {
+      "name": "Mozia Professional Business Centre",
+      "street": {
+        "en": "10 Belfield Road, 2nd Floor",
+        "fr": "10, Belfield Road, 2e étage"
+      },
+      "city": "Etobicoke",
+      "region": "ON",
+      "postal": "M9W 1G1"
+    },
+    {
+      "name": "",
+      "street": {
+        "en": "64 Vanevery Street",
+        "fr": "64, Vanevery Street"
+      },
+      "city": "Etobicoke",
+      "region": "ON",
+      "postal": "M8V 1Y6"
+    }
   ]
 }

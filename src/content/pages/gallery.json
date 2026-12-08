@@ -1,210 +1,220 @@
 {
-  "photos": [
-    {
-      "id": 1,
-      "category": "workshops",
-      "title": "Community Session",
-      "url": "https://i.imgur.com/jZQ3NqP.png"
+  "seo": {
+    "title": {
+      "en": "Gallery | Knowledge Without Borders",
+      "fr": "Galerie | Connaissance Sans Frontières"
     },
-    {
-      "id": 2,
-      "category": "training",
-      "title": "Professional Development",
-      "url": "https://i.imgur.com/LAznKX0.png"
+    "description": {
+      "en": "Photos of Knowledge Without Borders and Dr. François Yabit: community awards, galas, receptions and cultural celebrations.",
+      "fr": "Photos de Connaissance Sans Frontières et de M. François Yabit : prix communautaires, galas, réceptions et célébrations culturelles."
     },
-    {
-      "id": 3,
-      "category": "meetings",
-      "title": "Strategic Planning",
-      "url": "https://i.imgur.com/ng8UgtI.png"
+    "image": "/media/photos/g-impact-award.webp"
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Gallery",
+      "fr": "Galerie"
     },
-    {
-      "id": 4,
-      "category": "events",
-      "title": "Annual Gathering",
-      "url": "https://i.imgur.com/kFdmf6B.png"
+    "title": {
+      "en": "Moments with our community.",
+      "fr": "Des moments avec notre communauté."
     },
-    {
-      "id": 5,
-      "category": "achievements",
-      "title": "Program Success",
-      "url": "https://i.imgur.com/pNoljJc.png"
-    },
-    {
-      "id": 6,
-      "category": "workshops",
-      "title": "Skill Building",
-      "url": "https://i.imgur.com/BCnL9sQ.png"
-    },
-    {
-      "id": 7,
-      "category": "training",
-      "title": "Capacity Building",
-      "url": "https://i.imgur.com/R1KXnio.png"
-    },
-    {
-      "id": 8,
-      "category": "meetings",
-      "title": "Leadership Sync",
-      "url": "https://i.imgur.com/2Yu3Px8.png"
-    },
-    {
-      "id": 9,
-      "category": "events",
-      "title": "Community Outreach",
-      "url": "https://i.imgur.com/OG2MtRO.png"
-    },
-    {
-      "id": 10,
-      "category": "achievements",
-      "title": "Milestone Celebration",
-      "url": "https://i.imgur.com/EBgoezX.png"
-    },
-    {
-      "id": 11,
-      "category": "workshops",
-      "title": "Workshop Highlight",
-      "url": "https://i.imgur.com/vpUJcIx.png"
-    },
-    {
-      "id": 12,
-      "category": "training",
-      "title": "Group Training",
-      "url": "https://i.imgur.com/uDPG4Pc.png"
-    },
-    {
-      "id": 13,
-      "category": "meetings",
-      "title": "Board Meeting",
-      "url": "https://i.imgur.com/M05LmNo.png"
-    },
-    {
-      "id": 14,
-      "category": "events",
-      "title": "Networking Event",
-      "url": "https://i.imgur.com/KH6njqF.png"
-    },
-    {
-      "id": 15,
-      "category": "achievements",
-      "title": "Project Completion",
-      "url": "https://i.imgur.com/xuJG6eA.png"
-    },
-    {
-      "id": 16,
-      "category": "workshops",
-      "title": "Collaborative Space",
-      "url": "https://i.imgur.com/71jd7E0.png"
-    },
-    {
-      "id": 17,
-      "category": "training",
-      "title": "Empowerment Session",
-      "url": "https://i.imgur.com/twN1TUa.png"
-    },
-    {
-      "id": 18,
-      "category": "meetings",
-      "title": "Consultation",
-      "url": "https://i.imgur.com/EmYZKXx.png"
-    },
-    {
-      "id": 19,
-      "category": "events",
-      "title": "Partner Recognition",
-      "url": "https://i.imgur.com/acgPfaN.png"
-    },
-    {
-      "id": 20,
-      "category": "achievements",
-      "title": "Impact Report",
-      "url": "https://i.imgur.com/n4FABIU.png"
-    },
-    {
-      "id": 21,
-      "category": "workshops",
-      "title": "Innovation Workshop",
-      "url": "https://i.imgur.com/OQeCxDV.png"
-    },
-    {
-      "id": 22,
-      "category": "training",
-      "title": "Staff Development",
-      "url": "https://i.imgur.com/woMMspL.png"
-    },
-    {
-      "id": 23,
-      "category": "meetings",
-      "title": "Executive Session",
-      "url": "https://i.imgur.com/tAM8kht.png"
-    },
-    {
-      "id": 24,
-      "category": "events",
-      "title": "Forum Discussion",
-      "url": "https://i.imgur.com/258rsQt.png"
-    },
-    {
-      "id": 25,
-      "category": "achievements",
-      "title": "Excellence Award",
-      "url": "https://i.imgur.com/bKWXzMw.png"
-    },
-    {
-      "id": 26,
-      "category": "workshops",
-      "title": "Hands-on Learning",
-      "url": "https://i.imgur.com/mG5Ls7y.png"
-    },
-    {
-      "id": 27,
-      "category": "training",
-      "title": "Educational Seminar",
-      "url": "https://i.imgur.com/cTeUZtm.png"
+    "lead": {
+      "en": "Tap any photo to view it full screen, then swipe or use the arrow keys.",
+      "fr": "Touchez une photo pour l’afficher en plein écran, puis glissez ou utilisez les flèches du clavier."
     }
-  ],
-  "galleryHero": {
-    "title": "Our Achievements Gallery",
-    "text": "Visual documentation of our capacity-building work and organizational transformations."
   },
   "categories": [
     {
-      "id": "all",
-      "name": "All Photos",
-      "icon": "ri-image-line"
-    },
-    {
-      "id": "workshops",
-      "name": "Workshops",
-      "icon": "ri-presentation-line"
-    },
-    {
-      "id": "training",
-      "name": "Training",
-      "icon": "ri-graduation-cap-line"
-    },
-    {
-      "id": "meetings",
-      "name": "Meetings",
-      "icon": "ri-team-line"
+      "id": "awards",
+      "label": {
+        "en": "Awards",
+        "fr": "Distinctions"
+      }
     },
     {
       "id": "events",
-      "name": "Events",
-      "icon": "ri-calendar-event-line"
+      "label": {
+        "en": "Events & galas",
+        "fr": "Événements et galas"
+      }
     },
     {
-      "id": "achievements",
-      "name": "Achievements",
-      "icon": "ri-trophy-line"
+      "id": "culture",
+      "label": {
+        "en": "Culture & portraits",
+        "fr": "Culture et portraits"
+      }
     }
   ],
-  "lightbox": {
-    "imageAlt": "Expanded view"
-  },
-  "page": {
-    "text": "Loading Gallery...",
-    "heading": "Ready to Create Your Success Story?",
-    "text2": "Start Your Project"
-  }
+  "photos": [
+    {
+      "src": "/media/photos/founder-yabit.webp",
+      "category": "awards",
+      "alt": {
+        "en": "Dr. François Yabit, CEO and Founder",
+        "fr": "M. François Yabit, PDG et fondateur"
+      }
+    },
+    {
+      "src": "/media/photos/g-impact-award.webp",
+      "category": "awards",
+      "alt": {
+        "en": "Community Impact Award presented to Dr. François Yabit",
+        "fr": "Prix d’impact communautaire remis à M. François Yabit"
+      }
+    },
+    {
+      "src": "/media/photos/g-service-award.webp",
+      "category": "awards",
+      "alt": {
+        "en": "Community Service Award presented to Dr. François Yabit",
+        "fr": "Prix de service communautaire remis à M. François Yabit"
+      }
+    },
+    {
+      "src": "/media/photos/g-award-plaque.webp",
+      "category": "awards",
+      "alt": {
+        "en": "Dr. Yabit holding one of his awards",
+        "fr": "M. Yabit tenant l’un de ses prix"
+      }
+    },
+    {
+      "src": "/media/photos/g-awards-table.webp",
+      "category": "awards",
+      "alt": {
+        "en": "Dr. Yabit with awards and recognitions he has received",
+        "fr": "M. Yabit avec des prix et distinctions reçus"
+      }
+    },
+    {
+      "src": "/media/photos/g-cibwe-stage.webp",
+      "category": "events",
+      "alt": {
+        "en": "Dr. Yabit at the CIBWE gala",
+        "fr": "M. Yabit au gala CIBWE"
+      }
+    },
+    {
+      "src": "/media/photos/g-cibwe-gala.webp",
+      "category": "events",
+      "alt": {
+        "en": "On the media wall at the CIBWE gala",
+        "fr": "Devant le mur médiatique du gala CIBWE"
+      }
+    },
+    {
+      "src": "/media/photos/g-red-carpet.webp",
+      "category": "events",
+      "alt": {
+        "en": "Dr. Yabit at a gala",
+        "fr": "M. Yabit lors d’un gala"
+      }
+    },
+    {
+      "src": "/media/photos/g-gala-dinner.webp",
+      "category": "events",
+      "alt": {
+        "en": "Guests seated for a gala dinner",
+        "fr": "Des invités attablés lors d’un dîner de gala"
+      }
+    },
+    {
+      "src": "/media/photos/g-delegation.webp",
+      "category": "events",
+      "alt": {
+        "en": "With fellow guests at a community reception",
+        "fr": "Avec d’autres invités lors d’une réception communautaire"
+      }
+    },
+    {
+      "src": "/media/photos/g-dignitary.webp",
+      "category": "events",
+      "alt": {
+        "en": "With guests at a community event",
+        "fr": "Avec des invités lors d’un événement communautaire"
+      }
+    },
+    {
+      "src": "/media/photos/g-officials.webp",
+      "category": "events",
+      "alt": {
+        "en": "Guests gathered at an official reception",
+        "fr": "Des invités réunis lors d’une réception officielle"
+      }
+    },
+    {
+      "src": "/media/photos/g-partners-office.webp",
+      "category": "events",
+      "alt": {
+        "en": "With partners at an office event",
+        "fr": "Avec des partenaires lors d’un événement au bureau"
+      }
+    },
+    {
+      "src": "/media/photos/g-community-event.webp",
+      "category": "events",
+      "alt": {
+        "en": "At a community gathering",
+        "fr": "Lors d’un rassemblement communautaire"
+      }
+    },
+    {
+      "src": "/media/photos/g-reception.webp",
+      "category": "events",
+      "alt": {
+        "en": "Dr. Yabit at a reception",
+        "fr": "M. Yabit lors d’une réception"
+      }
+    },
+    {
+      "src": "/media/photos/g-awards-portrait.webp",
+      "category": "culture",
+      "alt": {
+        "en": "Dr. François Yabit",
+        "fr": "M. François Yabit"
+      }
+    },
+    {
+      "src": "/media/photos/g-agbada.webp",
+      "category": "culture",
+      "alt": {
+        "en": "Dr. Yabit in traditional attire",
+        "fr": "M. Yabit en tenue traditionnelle"
+      }
+    },
+    {
+      "src": "/media/photos/g-traditional-pair.webp",
+      "category": "culture",
+      "alt": {
+        "en": "In traditional attire at a cultural celebration",
+        "fr": "En tenue traditionnelle lors d’une célébration culturelle"
+      }
+    },
+    {
+      "src": "/media/photos/g-cultural-dress.webp",
+      "category": "culture",
+      "alt": {
+        "en": "Traditional dress at a cultural event",
+        "fr": "Tenue traditionnelle lors d’un événement culturel"
+      }
+    },
+    {
+      "src": "/media/photos/g-heritage-lounge.webp",
+      "category": "culture",
+      "alt": {
+        "en": "Dr. Yabit at a celebration",
+        "fr": "M. Yabit lors d’une célébration"
+      }
+    },
+    {
+      "src": "/media/photos/g-portrait-scarf.webp",
+      "category": "culture",
+      "alt": {
+        "en": "Dr. François Yabit",
+        "fr": "M. François Yabit"
+      }
+    }
+  ]
 }

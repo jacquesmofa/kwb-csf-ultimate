@@ -1,292 +1,566 @@
 {
+  "seo": {
+    "title": {
+      "en": "Consulting services | Knowledge Without Borders",
+      "fr": "Services-conseils | Connaissance Sans Frontières"
+    },
+    "description": {
+      "en": "Strategic planning, M&E, proposal writing, finance, tax, business plans, HR, employment readiness and translation, in English and French.",
+      "fr": "Planification stratégique, S&E, propositions, finances, impôt, plans d’affaires, RH, préparation à l’emploi et traduction, en français et en anglais."
+    },
+    "image": "/media/photos/s-team-call.webp"
+  },
   "hero": {
-    "backgroundImage": "https://readdy.ai/api/search-image?query=Professional%20African%20Canadian%20consulting%20team%20providing%20capacity%20building%20services%2C%20Black%20professionals%20in%20modern%20office%2C%20brown%20skin%20professionals%2C%20organizational%20development%2C%20strategic%20planning%2C%20collaborative%20work%20environment%2C%20natural%20lighting&width=1920&height=1080&seq=services-hero-bg-v2&orientation=landscape",
-    "title": "Comprehensive Consulting Services",
-    "text": "Eight specialized consulting areas designed to strengthen organizational capacity, enhance operational efficiency, and drive sustainable growth across diverse sectors",
-    "label": "✓ Bilingual Services",
-    "label2": "✓ Expert Consultants",
-    "label3": "✓ Proven Results",
-    "label4": "✓ Customized Solutions"
-  },
-  "processes": [
-    {
-      "step": "01",
-      "title": "Initial Consultation & Assessment",
-      "description": "We begin with a comprehensive organizational assessment to identify strengths, weaknesses, opportunities, and areas for improvement. This includes stakeholder interviews, document review, and organizational analysis.",
-      "duration": "1-2 weeks"
+    "eyebrow": {
+      "en": "Services",
+      "fr": "Services"
     },
-    {
-      "step": "02",
-      "title": "Strategic Planning & Design",
-      "description": "Develop customized strategic plans and implementation roadmaps aligned with your organization's mission, vision, and goals. We create detailed action plans with clear timelines and measurable outcomes.",
-      "duration": "2-3 weeks"
+    "title": {
+      "en": "Eight consulting clusters, one bilingual team.",
+      "fr": "Huit pôles de conseil, une équipe bilingue."
     },
-    {
-      "step": "03",
-      "title": "Implementation Support & Training",
-      "description": "Provide ongoing support and guidance throughout the implementation process. This includes staff training, system setup, and continuous monitoring to ensure successful outcomes.",
-      "duration": "Ongoing"
+    "lead": {
+      "en": "Our multidisciplinary experts work across eight consulting clusters, plus translation and interpretation. Most clients start with one need and discover how the pieces fit together.",
+      "fr": "Nos experts multidisciplinaires travaillent dans huit pôles de conseil, en plus de la traduction et de l’interprétation. La plupart de nos clients arrivent avec un besoin et découvrent comment les pièces s’assemblent."
     },
-    {
-      "step": "04",
-      "title": "Monitoring, Evaluation & Optimization",
-      "description": "Establish robust M&E frameworks to track progress and measure the impact of implemented strategies. Regular reviews and adjustments ensure continuous improvement and sustainability.",
-      "duration": "Quarterly"
+    "image": "/media/photos/s-team-call.webp",
+    "imageAlt": {
+      "en": "A consulting team meeting around a table, with a colleague joining by video",
+      "fr": "Une équipe-conseil réunie autour d’une table, avec une collègue en vidéoconférence"
     }
-  ],
-  "processSection": {
-    "heading": "Our Proven Methodology",
-    "text": "A systematic, evidence-based approach to organizational capacity building that ensures sustainable results and measurable impact"
   },
-  "serviceAreas": [
-    {
-      "title": "Organizational Capacity Building",
-      "description": "Comprehensive organizational development including board, staff, and volunteer training",
-      "icon": "ri-building-line",
-      "details": [
-        "Board governance and leadership development",
-        "Staff capacity building and professional development",
-        "Volunteer management and training programs",
-        "Organizational structure optimization",
-        "Change management and transformation"
-      ]
-    },
-    {
-      "title": "Research & Development",
-      "description": "Fundraising strategies and funding proposal writing expertise",
-      "icon": "ri-search-line",
-      "details": [
-        "Grant research and identification",
-        "Proposal writing and development",
-        "Fundraising strategy development",
-        "Donor relationship management",
-        "Social enterprise development"
-      ]
-    },
-    {
-      "title": "Human Resources & Procedures",
-      "description": "Complete HR policy development and management systems",
-      "icon": "ri-team-line",
-      "details": [
-        "HR policy development and implementation",
-        "Recruitment and selection procedures",
-        "Performance management systems",
-        "Employee handbook creation",
-        "Workplace safety and compliance"
-      ]
-    },
-    {
-      "title": "Financial Service Support",
-      "description": "Comprehensive financial management and accounting services",
-      "icon": "ri-money-dollar-circle-line",
-      "details": [
-        "Budget development and management",
-        "Financial statement preparation",
-        "Accounting system setup and training",
-        "Tax preparation and filing",
-        "Financial controls and procedures"
-      ]
-    },
-    {
-      "title": "Monitoring & Evaluation",
-      "description": "Robust M&E frameworks for program assessment and impact measurement",
-      "icon": "ri-bar-chart-line",
-      "details": [
-        "M&E framework design and implementation",
-        "Data collection and analysis systems",
-        "Impact assessment and evaluation",
-        "Reporting and documentation",
-        "Continuous improvement processes"
-      ]
-    },
-    {
-      "title": "Translation & Interpretation",
-      "description": "Professional bilingual services for diverse communication needs",
-      "icon": "ri-translate-line",
-      "details": [
-        "Document translation services",
-        "Simultaneous interpretation",
-        "Cultural adaptation and localization",
-        "Multilingual content development",
-        "Cross-cultural communication training"
-      ]
-    },
-    {
-      "title": "Employment Readiness",
-      "description": "Comprehensive job preparation and career development programs",
-      "icon": "ri-briefcase-line",
-      "details": [
-        "Resume and cover letter development",
-        "Interview preparation and coaching",
-        "Skills assessment and development",
-        "Job search strategies and networking",
-        "Career planning and advancement"
-      ]
-    },
-    {
-      "title": "International Development",
-      "description": "Global capacity building and overseas placement programs",
-      "icon": "ri-global-line",
-      "details": [
-        "International development project design",
-        "Cross-cultural competency training",
-        "Overseas placement and support",
-        "Global partnership development",
-        "Cultural exchange programs"
-      ]
-    }
-  ],
-  "serviceAreasSection": {
-    "heading": "Eight Specialized Service Areas",
-    "text": "Comprehensive consulting solutions across diverse organizational needs and sectors"
+  "specialists": {
+    "en": "When a project calls for it, we bring in trusted specialists to extend our services beyond our core expertise.",
+    "fr": "Lorsqu’un projet l’exige, nous faisons appel à des spécialistes de confiance pour élargir nos services au-delà de notre expertise principale."
   },
-  "industries": [
+  "items": [
     {
-      "name": "Non-Profit Organizations",
-      "description": "Specialized support for charitable organizations, foundations, and community groups",
-      "icon": "ri-heart-line",
-      "color": "red"
+      "slug": "strategic-planning",
+      "image": "/media/photos/s-strategy-chart.webp",
+      "title": {
+        "en": "Strategic Planning & Implementation",
+        "fr": "Planification stratégique et mise en œuvre"
+      },
+      "short": {
+        "en": "Clear direction, realistic roadmaps and the follow-through to reach them.",
+        "fr": "Une orientation claire, des feuilles de route réalistes et le suivi pour y arriver."
+      },
+      "intro": {
+        "en": "A strategy only matters if people can carry it out. We help your board, staff and partners agree on where the organization is going, then turn that agreement into a step-by-step roadmap with owners, timelines and measures.",
+        "fr": "Une stratégie n’a de valeur que si l’équipe peut la réaliser. Nous aidons votre conseil, votre personnel et vos partenaires à s’entendre sur la direction à prendre, puis nous transformons cette entente en une feuille de route détaillée, avec responsables, échéanciers et indicateurs."
+      },
+      "does": [
+        {
+          "en": "Organizational assessment and SWOT analysis",
+          "fr": "Évaluation organisationnelle et analyse FFPM"
+        },
+        {
+          "en": "Mission, vision and values workshops",
+          "fr": "Ateliers sur la mission, la vision et les valeurs"
+        },
+        {
+          "en": "Three- to five-year strategic plans",
+          "fr": "Plans stratégiques de trois à cinq ans"
+        },
+        {
+          "en": "Implementation roadmaps with owners and timelines",
+          "fr": "Feuilles de route avec responsables et échéanciers"
+        },
+        {
+          "en": "Board and staff retreats, facilitated in English or French",
+          "fr": "Retraites du conseil et du personnel, animées en anglais ou en français"
+        },
+        {
+          "en": "Quarterly progress reviews",
+          "fr": "Revues trimestrielles des progrès"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Boards preparing a new strategic cycle",
+          "fr": "Conseils qui préparent un nouveau cycle stratégique"
+        },
+        {
+          "en": "Growing non-profits and community organizations",
+          "fr": "Organismes communautaires et sans but lucratif en croissance"
+        },
+        {
+          "en": "Small and medium businesses entering a new stage",
+          "fr": "PME qui entrent dans une nouvelle étape"
+        }
+      ],
+      "outcome": {
+        "en": "A written strategic plan your team owns, and a roadmap that says who does what, by when.",
+        "fr": "Un plan stratégique écrit que votre équipe s’approprie, et une feuille de route qui précise qui fait quoi, et pour quand."
+      }
     },
     {
-      "name": "Healthcare & Social Services",
-      "description": "Capacity building for healthcare providers and social service organizations",
-      "icon": "ri-hospital-line",
-      "color": "green"
+      "slug": "program-evaluation",
+      "image": "/media/photos/s-evaluation.webp",
+      "title": {
+        "en": "Program Development, Monitoring & Evaluation",
+        "fr": "Élaboration de programmes, suivi et évaluation"
+      },
+      "short": {
+        "en": "Design programs that work and prove it with sound evidence.",
+        "fr": "Concevoir des programmes efficaces et le démontrer avec des données solides."
+      },
+      "intro": {
+        "en": "Funders and communities want to see results. We design programs and projects around clear outcomes, build simple monitoring tools your staff can actually use, and carry out evaluations that show what worked and what to change.",
+        "fr": "Les bailleurs de fonds et les communautés veulent voir des résultats. Nous concevons des programmes et des projets axés sur des résultats clairs, créons des outils de suivi simples que votre personnel peut réellement utiliser et réalisons des évaluations qui montrent ce qui a fonctionné et ce qu’il faut changer."
+      },
+      "does": [
+        {
+          "en": "Program and project design, logic models and theories of change",
+          "fr": "Conception de programmes et de projets, modèles logiques et théories du changement"
+        },
+        {
+          "en": "Monitoring and evaluation (M&E) frameworks and indicators",
+          "fr": "Cadres de suivi et d’évaluation (S&E) et indicateurs"
+        },
+        {
+          "en": "Data collection tools, surveys and interviews",
+          "fr": "Outils de collecte de données, sondages et entretiens"
+        },
+        {
+          "en": "Mid-term and final evaluations",
+          "fr": "Évaluations de mi-parcours et finales"
+        },
+        {
+          "en": "Feasibility studies",
+          "fr": "Études de faisabilité"
+        },
+        {
+          "en": "Reports for boards and funders",
+          "fr": "Rapports pour les conseils et les bailleurs de fonds"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Organizations launching a new program",
+          "fr": "Organismes qui lancent un nouveau programme"
+        },
+        {
+          "en": "Projects with funder reporting requirements",
+          "fr": "Projets soumis à des exigences de reddition de comptes"
+        },
+        {
+          "en": "Teams that want to measure their impact",
+          "fr": "Équipes qui veulent mesurer leur impact"
+        }
+      ],
+      "outcome": {
+        "en": "A program built on clear outcomes and the evidence to show its impact.",
+        "fr": "Un programme fondé sur des résultats clairs, et les preuves de son impact."
+      }
     },
     {
-      "name": "Educational Institutions",
-      "description": "Strategic planning and development for schools, colleges, and training centers",
-      "icon": "ri-school-line",
-      "color": "blue"
+      "slug": "funding-proposals",
+      "image": "/media/photos/s-proposal-desk.webp",
+      "title": {
+        "en": "Funding Research & Proposal Writing",
+        "fr": "Recherche de financement et rédaction de propositions"
+      },
+      "short": {
+        "en": "Find the right funders and write proposals that get read.",
+        "fr": "Trouver les bons bailleurs de fonds et rédiger des propositions qui retiennent l’attention."
+      },
+      "intro": {
+        "en": "Good work deserves funding. We research grants and funders that match your mission, write and review proposals with you, and train your team so that the next application is easier than the last.",
+        "fr": "Le bon travail mérite d’être financé. Nous repérons les subventions et les bailleurs de fonds qui correspondent à votre mission, rédigeons et révisons les propositions avec vous, et formons votre équipe pour que chaque nouvelle demande soit plus facile que la précédente."
+      },
+      "does": [
+        {
+          "en": "Grant and funder research",
+          "fr": "Recherche de subventions et de bailleurs de fonds"
+        },
+        {
+          "en": "Proposal and application writing",
+          "fr": "Rédaction de propositions et de demandes"
+        },
+        {
+          "en": "Budgets and budget narratives for proposals",
+          "fr": "Budgets et justifications budgétaires des propositions"
+        },
+        {
+          "en": "Review and editing of your drafts",
+          "fr": "Révision et correction de vos ébauches"
+        },
+        {
+          "en": "Fundraising strategy and donor relations",
+          "fr": "Stratégie de collecte de fonds et relations avec les donateurs"
+        },
+        {
+          "en": "Proposal-writing training for staff and volunteers",
+          "fr": "Formation à la rédaction de propositions pour le personnel et les bénévoles"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Non-profits and charities",
+          "fr": "Organismes sans but lucratif et de bienfaisance"
+        },
+        {
+          "en": "Community and faith-based organizations",
+          "fr": "Organismes communautaires et confessionnels"
+        },
+        {
+          "en": "Social enterprises",
+          "fr": "Entreprises sociales"
+        }
+      ],
+      "outcome": {
+        "en": "Stronger applications, a list of matched funders and a team that can write the next one.",
+        "fr": "Des demandes plus solides, une liste de bailleurs de fonds ciblés et une équipe capable de rédiger la prochaine."
+      }
     },
     {
-      "name": "Government Agencies",
-      "description": "Public sector consulting and capacity building for government departments",
-      "icon": "ri-government-line",
-      "color": "purple"
+      "slug": "finance-accounting",
+      "image": "/media/photos/s-finance-laptop.webp",
+      "title": {
+        "en": "Budgeting, Finance & Accounting",
+        "fr": "Budgétisation, finances et comptabilité"
+      },
+      "short": {
+        "en": "Sound budgets, clean books and reports you can stand behind.",
+        "fr": "Des budgets solides, une comptabilité en ordre et des rapports fiables."
+      },
+      "intro": {
+        "en": "Strong finances build trust with boards, funders and members. We set up and train on budgeting and accounting systems, put the right financial controls in place and help you prepare clear reports and audits.",
+        "fr": "Des finances saines inspirent confiance aux conseils, aux bailleurs de fonds et aux membres. Nous mettons en place des systèmes de budgétisation et de comptabilité, formons votre équipe, établissons les contrôles financiers appropriés et vous aidons à préparer des rapports et des vérifications clairs."
+      },
+      "does": [
+        {
+          "en": "Budget development and management",
+          "fr": "Élaboration et gestion budgétaires"
+        },
+        {
+          "en": "Accounting system setup and training",
+          "fr": "Mise en place de systèmes comptables et formation"
+        },
+        {
+          "en": "Financial statements and reporting",
+          "fr": "États financiers et rapports"
+        },
+        {
+          "en": "Financial controls and procedures",
+          "fr": "Contrôles et procédures financiers"
+        },
+        {
+          "en": "Cash-flow management",
+          "fr": "Gestion de la trésorerie"
+        },
+        {
+          "en": "Audit preparation",
+          "fr": "Préparation aux vérifications"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Non-profits with growing budgets",
+          "fr": "Organismes dont le budget croît"
+        },
+        {
+          "en": "Small and medium businesses",
+          "fr": "Petites et moyennes entreprises"
+        },
+        {
+          "en": "Treasurers and finance committees",
+          "fr": "Trésoriers et comités des finances"
+        }
+      ],
+      "outcome": {
+        "en": "Financial systems that are clear, controlled and ready for any audit.",
+        "fr": "Des systèmes financiers clairs, contrôlés et prêts pour toute vérification."
+      }
     },
     {
-      "name": "Small & Medium Enterprises",
-      "description": "Business development and strategic planning for growing companies",
-      "icon": "ri-store-line",
-      "color": "orange"
+      "slug": "tax-preparation",
+      "image": "/media/photos/s-advisor.webp",
+      "title": {
+        "en": "Personal & Business Income Tax",
+        "fr": "Impôt des particuliers et des entreprises"
+      },
+      "short": {
+        "en": "Income tax returns prepared and filed on time.",
+        "fr": "Déclarations de revenus préparées et produites à temps."
+      },
+      "intro": {
+        "en": "We prepare and file personal and business income tax returns, explain each step in plain language, in English or in French, and help you keep the right records through the year.",
+        "fr": "Nous préparons et produisons les déclarations de revenus des particuliers et des entreprises, expliquons chaque étape en langage simple, en anglais ou en français, et vous aidons à tenir les bons registres tout au long de l’année."
+      },
+      "does": [
+        {
+          "en": "Personal income tax returns",
+          "fr": "Déclarations de revenus des particuliers"
+        },
+        {
+          "en": "Business income tax returns",
+          "fr": "Déclarations de revenus des entreprises"
+        },
+        {
+          "en": "Year-round record keeping guidance",
+          "fr": "Conseils sur la tenue de registres toute l’année"
+        },
+        {
+          "en": "Help with documents and slips",
+          "fr": "Aide avec les documents et les feuillets"
+        },
+        {
+          "en": "Filing on time",
+          "fr": "Production dans les délais"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Individuals and families",
+          "fr": "Particuliers et familles"
+        },
+        {
+          "en": "Self-employed people",
+          "fr": "Travailleurs autonomes"
+        },
+        {
+          "en": "Small businesses",
+          "fr": "Petites entreprises"
+        }
+      ],
+      "outcome": {
+        "en": "Returns filed correctly and on time, explained in the language you prefer.",
+        "fr": "Des déclarations produites correctement et à temps, expliquées dans la langue de votre choix."
+      }
     },
     {
-      "name": "International Development",
-      "description": "Cross-border capacity building and international cooperation projects",
-      "icon": "ri-earth-line",
-      "color": "teal"
+      "slug": "business-plans",
+      "image": "/media/photos/s-plan-board.webp",
+      "title": {
+        "en": "Business Plan Development",
+        "fr": "Élaboration de plans d’affaires"
+      },
+      "short": {
+        "en": "A business plan that convinces lenders, partners and you.",
+        "fr": "Un plan d’affaires qui convainc les prêteurs, les partenaires et vous-même."
+      },
+      "intro": {
+        "en": "Whether you are starting, growing or applying for financing, we work with you on the research, numbers and story your business plan needs, so that it is credible and useful long after it is written.",
+        "fr": "Que vous démarriez, preniez de l’expansion ou demandiez du financement, nous travaillons avec vous sur la recherche, les chiffres et le récit dont votre plan d’affaires a besoin, pour qu’il soit crédible et utile bien après sa rédaction."
+      },
+      "does": [
+        {
+          "en": "Market and competitor research",
+          "fr": "Étude de marché et de la concurrence"
+        },
+        {
+          "en": "Business model and operations plan",
+          "fr": "Modèle d’affaires et plan des opérations"
+        },
+        {
+          "en": "Financial projections",
+          "fr": "Prévisions financières"
+        },
+        {
+          "en": "Plans for financing and grant applications",
+          "fr": "Plans pour les demandes de financement et de subventions"
+        },
+        {
+          "en": "Social enterprise plans",
+          "fr": "Plans d’entreprise sociale"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Entrepreneurs and start-ups",
+          "fr": "Entrepreneurs et jeunes entreprises"
+        },
+        {
+          "en": "Small businesses seeking financing",
+          "fr": "Petites entreprises en quête de financement"
+        },
+        {
+          "en": "Non-profits starting a social enterprise",
+          "fr": "Organismes qui lancent une entreprise sociale"
+        }
+      ],
+      "outcome": {
+        "en": "A complete, credible business plan with projections you understand.",
+        "fr": "Un plan d’affaires complet et crédible, avec des prévisions que vous comprenez."
+      }
+    },
+    {
+      "slug": "employment-readiness",
+      "image": "/media/photos/s-jobseeker.webp",
+      "title": {
+        "en": "Employment Readiness Training",
+        "fr": "Préparation à l’emploi"
+      },
+      "short": {
+        "en": "Job-search skills and confidence for the Canadian workplace.",
+        "fr": "Compétences de recherche d’emploi et confiance pour le milieu de travail canadien."
+      },
+      "intro": {
+        "en": "Our employment readiness program prepares job seekers, including newcomers, for the Canadian job market: from résumés and interviews to networking and workplace communication.",
+        "fr": "Notre programme de préparation à l’emploi prépare les chercheurs d’emploi, y compris les nouveaux arrivants, au marché du travail canadien : du curriculum vitæ à l’entrevue, en passant par le réseautage et la communication en milieu de travail."
+      },
+      "does": [
+        {
+          "en": "Résumés and cover letters",
+          "fr": "Curriculum vitæ et lettres de présentation"
+        },
+        {
+          "en": "Interview preparation and practice",
+          "fr": "Préparation et pratique des entrevues"
+        },
+        {
+          "en": "Job-search strategies",
+          "fr": "Stratégies de recherche d’emploi"
+        },
+        {
+          "en": "Networking and professional relationships",
+          "fr": "Réseautage et relations professionnelles"
+        },
+        {
+          "en": "Workplace communication and etiquette",
+          "fr": "Communication et savoir-être au travail"
+        },
+        {
+          "en": "Career planning and online presence",
+          "fr": "Planification de carrière et présence en ligne"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Job seekers and career changers",
+          "fr": "Chercheurs d’emploi et personnes en réorientation"
+        },
+        {
+          "en": "Newcomers to Canada",
+          "fr": "Nouveaux arrivants au Canada"
+        },
+        {
+          "en": "Youth entering the workforce",
+          "fr": "Jeunes qui entrent sur le marché du travail"
+        }
+      ],
+      "outcome": {
+        "en": "A ready résumé, interview confidence and a personal career action plan.",
+        "fr": "Un CV prêt, de l’assurance en entrevue et un plan d’action de carrière personnel."
+      }
+    },
+    {
+      "slug": "human-resources",
+      "image": "/media/photos/s-interview.webp",
+      "title": {
+        "en": "Human Resources Procedures",
+        "fr": "Procédures de ressources humaines"
+      },
+      "short": {
+        "en": "Fair, consistent HR from hiring to evaluation.",
+        "fr": "Des RH justes et cohérentes, de l’embauche à l’évaluation."
+      },
+      "intro": {
+        "en": "People are your organization’s greatest strength. We write and put in place the HR procedures that keep hiring fair, expectations clear and staff supported: recruitment, training, evaluation and personnel policies.",
+        "fr": "Votre personnel est votre plus grande force. Nous rédigeons et mettons en place les procédures de RH qui assurent une embauche équitable, des attentes claires et un personnel soutenu : recrutement, formation, évaluation et politiques du personnel."
+      },
+      "does": [
+        {
+          "en": "Recruitment and selection procedures",
+          "fr": "Procédures de recrutement et de sélection"
+        },
+        {
+          "en": "Onboarding and staff training",
+          "fr": "Accueil et formation du personnel"
+        },
+        {
+          "en": "Performance evaluation systems",
+          "fr": "Systèmes d’évaluation du rendement"
+        },
+        {
+          "en": "Personnel policies and employee handbooks",
+          "fr": "Politiques du personnel et guides de l’employé"
+        },
+        {
+          "en": "Job descriptions",
+          "fr": "Descriptions de poste"
+        },
+        {
+          "en": "Volunteer management",
+          "fr": "Gestion des bénévoles"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Organizations hiring their first staff",
+          "fr": "Organismes qui embauchent leur premier personnel"
+        },
+        {
+          "en": "Growing teams that need structure",
+          "fr": "Équipes en croissance qui ont besoin de structure"
+        },
+        {
+          "en": "Boards updating personnel policies",
+          "fr": "Conseils qui mettent à jour leurs politiques du personnel"
+        }
+      ],
+      "outcome": {
+        "en": "A complete set of HR procedures and a handbook your staff can rely on.",
+        "fr": "Un ensemble complet de procédures de RH et un guide sur lequel votre personnel peut compter."
+      }
+    },
+    {
+      "slug": "translation-interpretation",
+      "image": "/media/photos/s-interpreter-2.webp",
+      "title": {
+        "en": "Translation & Interpretation",
+        "fr": "Traduction et interprétation"
+      },
+      "short": {
+        "en": "English and French, written and spoken, with cultural care.",
+        "fr": "Anglais et français, à l’écrit comme à l’oral, avec sensibilité culturelle."
+      },
+      "intro": {
+        "en": "Being bilingual is at the heart of who we are. We translate documents, interpret at meetings and events, and adapt your content so that it speaks naturally to English- and French-speaking communities.",
+        "fr": "Le bilinguisme est au cœur de notre identité. Nous traduisons des documents, assurons l’interprétation lors de réunions et d’événements, et adaptons vos contenus pour qu’ils parlent naturellement aux communautés anglophones et francophones."
+      },
+      "does": [
+        {
+          "en": "Document translation, English ↔ French",
+          "fr": "Traduction de documents, anglais ↔ français"
+        },
+        {
+          "en": "Interpretation at meetings, workshops and events",
+          "fr": "Interprétation lors de réunions, d’ateliers et d’événements"
+        },
+        {
+          "en": "Cultural adaptation of content",
+          "fr": "Adaptation culturelle des contenus"
+        },
+        {
+          "en": "Bilingual reports, policies and websites",
+          "fr": "Rapports, politiques et sites Web bilingues"
+        },
+        {
+          "en": "Cross-cultural communication training",
+          "fr": "Formation en communication interculturelle"
+        }
+      ],
+      "forWho": [
+        {
+          "en": "Organizations serving francophone communities",
+          "fr": "Organismes au service des communautés francophones"
+        },
+        {
+          "en": "Events with English and French speakers",
+          "fr": "Événements réunissant anglophones et francophones"
+        },
+        {
+          "en": "Anyone who needs a document in the other official language",
+          "fr": "Toute personne qui a besoin d’un document dans l’autre langue officielle"
+        }
+      ],
+      "outcome": {
+        "en": "Clear, natural communication in both of Canada’s official languages.",
+        "fr": "Une communication claire et naturelle dans les deux langues officielles du Canada."
+      }
     }
-  ],
-  "industryExpertiseSection": {
-    "heading": "Industry Expertise",
-    "text": "Deep sector knowledge and specialized experience across diverse industries and organizational types"
-  },
-  "services": [
-    {
-      "title": "Strategic Planning & Implementation",
-      "description": "Comprehensive strategic planning services that help organizations define their vision, mission, and create actionable roadmaps for success.",
-      "detailedDescription": "Our strategic planning process involves extensive stakeholder consultation, environmental scanning, SWOT analysis, and the development of clear strategic priorities. We work with your team to create implementation roadmaps with specific timelines, resource requirements, and performance indicators to ensure successful execution.",
-      "features": [
-        "Vision and Mission Development",
-        "SWOT Analysis and Strategic Priorities",
-        "Implementation Roadmap Creation",
-        "Stakeholder Engagement Strategies",
-        "Performance Measurement Systems",
-        "Strategic Plan Documentation",
-        "Board and Staff Alignment",
-        "Quarterly Review Processes"
-      ],
-      "image": "https://readdy.ai/api/search-image?query=Professional%20Black%20business%20team%20working%20on%20strategic%20planning%20with%20charts%20and%20documents%2C%20modern%20office%20environment%2C%20collaborative%20meeting%2C%20business%20strategy%20development%2C%20clean%20corporate%20setting%2C%20natural%20lighting%2C%20professional%20atmosphere&width=400&height=300&seq=strategic-planning&orientation=landscape"
-    },
-    {
-      "title": "Monitoring & Evaluation Framework",
-      "description": "Develop robust M&E systems to assess program effectiveness, track progress, and demonstrate impact to stakeholders and funders.",
-      "detailedDescription": "Our M&E frameworks are designed to provide systematic information collection and analysis throughout your program lifecycle. We establish clear indicators, data collection methods, and reporting systems that enable evidence-based decision making and continuous improvement.",
-      "features": [
-        "M&E Framework Design",
-        "Logic Model Development",
-        "Data Collection Systems",
-        "Impact Assessment Tools",
-        "Reporting Templates",
-        "Evaluation Training",
-        "Database Setup and Management",
-        "Stakeholder Reporting Systems"
-      ],
-      "image": "https://readdy.ai/api/search-image?query=Data%20analysis%20and%20monitoring%20dashboard%20on%20computer%20screens%2C%20charts%20and%20graphs%2C%20evaluation%20metrics%2C%20professional%20analyst%20reviewing%20performance%20data%2C%20modern%20office%20setup%2C%20clean%20business%20environment&width=400&height=300&seq=monitoring-evaluation&orientation=landscape"
-    },
-    {
-      "title": "Fundraising & Proposal Writing",
-      "description": "Expert guidance in developing fundraising strategies, writing compelling grant proposals, and building sustainable revenue streams.",
-      "detailedDescription": "Our fundraising expertise covers the full spectrum from individual donor cultivation to major grant applications. We help organizations develop diversified funding strategies, write compelling proposals, and build lasting relationships with funders and supporters.",
-      "features": [
-        "Grant Writing and Proposal Development",
-        "Fundraising Strategy Development",
-        "Donor Relationship Management",
-        "Social Enterprise Development",
-        "Revenue Diversification Planning",
-        "Grant Research and Identification",
-        "Proposal Review and Editing",
-        "Funder Relationship Building"
-      ],
-      "image": "https://readdy.ai/api/search-image?query=Professional%20Black%20woman%20writing%20grant%20proposal%20at%20desk%20with%20laptop%2C%20documents%20and%20coffee%2C%20focused%20work%20environment%2C%20modern%20office%20space%2C%20natural%20lighting%2C%20business%20professional%20setting&width=400&height=300&seq=fundraising-writing&orientation=landscape"
-    },
-    {
-      "title": "Policies & Procedures Development",
-      "description": "Comprehensive policy development covering all aspects of organizational governance, HR, and operational procedures.",
-      "detailedDescription": "We develop complete policy frameworks that ensure legal compliance, operational efficiency, and organizational effectiveness. Our policies are tailored to your specific context while meeting industry standards and regulatory requirements.",
-      "features": [
-        "Code of Conduct and Ethics Policies",
-        "HR Policies and Procedures",
-        "Financial Management Policies",
-        "Health and Safety Guidelines",
-        "Board Governance Frameworks",
-        "Operational Procedures Manual",
-        "Risk Management Policies",
-        "Compliance and Regulatory Policies"
-      ],
-      "image": "https://readdy.ai/api/search-image?query=Legal%20documents%20and%20policy%20manuals%20on%20desk%2C%20professional%20office%20setting%2C%20organized%20paperwork%2C%20compliance%20documentation%2C%20business%20governance%20materials%2C%20clean%20corporate%20environment&width=400&height=300&seq=policies-procedures&orientation=landscape"
-    },
-    {
-      "title": "Financial Management & Budgeting",
-      "description": "Training and support in financial management, budgeting, accounting practices, and tax preparation for organizations.",
-      "detailedDescription": "Our financial management services ensure your organization maintains sound fiscal practices, meets regulatory requirements, and maximizes resource utilization. We provide both training and hands-on support to build internal capacity.",
-      "features": [
-        "Budget Development and Management",
-        "Financial Statement Analysis",
-        "Accounting System Setup",
-        "Tax Preparation and Filing",
-        "Financial Controls Implementation",
-        "Cash Flow Management",
-        "Financial Reporting Systems",
-        "Audit Preparation and Support"
-      ],
-      "image": "https://readdy.ai/api/search-image?query=Financial%20charts%20and%20budget%20spreadsheets%20on%20computer%20screen%2C%20calculator%20and%20documents%2C%20professional%20accountant%20working%2C%20modern%20office%20environment%2C%20business%20financial%20planning&width=400&height=300&seq=financial-management&orientation=landscape"
-    },
-    {
-      "title": "Training & Capacity Building",
-      "description": "Customized training programs for board members, staff, and volunteers to enhance organizational effectiveness.",
-      "detailedDescription": "Our training programs are designed to build individual and organizational capacity through interactive workshops, seminars, and ongoing coaching. We customize content to meet specific learning objectives and organizational needs.",
-      "features": [
-        "Board Governance Training",
-        "Leadership Development",
-        "Employment Readiness Programs",
-        "Skills Development Workshops",
-        "Organizational Training Programs",
-        "Professional Development Planning",
-        "Mentoring and Coaching",
-        "Train-the-Trainer Programs"
-      ],
-      "image": "https://readdy.ai/api/search-image?query=Professional%20training%20session%20with%20instructor%20presenting%20to%20Black%20group%20of%20participants%2C%20modern%20conference%20room%2C%20interactive%20workshop%2C%20capacity%20building%20seminar%2C%20collaborative%20learning%20environment&width=400&height=300&seq=training-capacity&orientation=landscape"
-    }
-  ],
-  "page": {
-    "text": "Loading...",
-    "heading": "Comprehensive Solutions",
-    "text2": "We offer a full range of capacity-building services designed to strengthen your organization from the ground up",
-    "heading2": "Ready to Strengthen Your Organization?",
-    "text3": "Let's discuss how our capacity-building services can help your organization achieve its goals and maximize its impact.",
-    "text4": "Schedule Consultation",
-    "text5": "Learn About Our Team"
-  }
+  ]
 }

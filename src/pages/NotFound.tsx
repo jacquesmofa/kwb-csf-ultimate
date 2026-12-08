@@ -1,17 +1,20 @@
 import { Link } from 'react-router-dom';
+import { useLang } from '../lib/i18n';
+import { services, ui } from '../lib/content';
+import Icon from '../components/Icon';
 
 export default function NotFound() {
+  const { t, to } = useLang();
+  const c = ui.common;
   return (
-    <div className="flex flex-col items-center justify-center min-h-[70vh] text-center px-4 py-20">
-      <p className="text-6xl font-bold text-indigo-900">404</p>
-      <h1 className="text-2xl md:text-3xl font-semibold mt-6 text-gray-900">Page not found / Page introuvable</h1>
-      <p className="mt-4 text-lg text-gray-600 max-w-xl">
-        The page you are looking for does not exist or has moved. La page que vous cherchez n'existe pas ou a été déplacée.
-      </p>
-      <Link to="/" className="mt-8 inline-flex items-center gap-2 rounded-lg bg-indigo-900 px-6 py-3 font-semibold text-white hover:bg-sky-700 transition-colors">
-        <i className="ri-home-4-line" aria-hidden="true"></i>
-        Home / Accueil
-      </Link>
-    </div>
+    <section className="wrap py-24 lg:py-32">
+      <p className="eyebrow">404</p>
+      <h1 className="mt-5 text-4xl font-bold sm:text-6xl">{t(c.notFoundTitle)}</h1>
+      <p className="mt-5 max-w-xl text-lg text-muted">{t(c.notFoundText)}</p>
+      <Link to={to('/')} className="btn btn-ember mt-8">{t(c.backHome)}<Icon name="arrow" className="w-4 h-4" /></Link>
+      <ul className="mt-14 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {services.items.map((s) => <li key={s.slug}><Link to={to(`/services/${s.slug}`)} className="block rounded-2xl bg-white p-5 font-semibold ring-1 ring-line hover:ring-ink">{t(s.title)}</Link></li>)}
+      </ul>
+    </section>
   );
 }

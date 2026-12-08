@@ -1,256 +1,522 @@
 {
+  "seo": {
+    "title": {
+      "en": "Training programs | Knowledge Without Borders",
+      "fr": "Programmes de formation | Connaissance Sans Frontières"
+    },
+    "description": {
+      "en": "Bilingual training for boards, leaders, staff, volunteers and job seekers: governance, leadership, employment readiness and skills workshops.",
+      "fr": "Formation bilingue pour conseils, cadres, personnel, bénévoles et chercheurs d’emploi : gouvernance, leadership, emploi et ateliers de compétences."
+    },
+    "image": "/media/photos/s-trainer.webp"
+  },
   "hero": {
-    "backgroundImage": "https://readdy.ai/api/search-image?query=Professional%20African%20Canadian%20training%20workshop%2C%20Black%20professionals%20in%20learning%20session%2C%20brown%20skin%20professionals%2C%20capacity%20building%20training%2C%20modern%20conference%20room%2C%20interactive%20professional%20development%2C%20natural%20lighting&width=1920&height=1080&seq=training-hero-bg-v2&orientation=landscape",
-    "title": "Professional Training Programs",
-    "text": "Comprehensive capacity-building training solutions for board members, staff, volunteers, and individuals seeking professional development",
-    "label": "✓ Interactive Workshops",
-    "label2": "✓ Customized Programs",
-    "label3": "✓ Expert Facilitators",
-    "label4": "✓ Bilingual Delivery"
+    "eyebrow": {
+      "en": "Training",
+      "fr": "Formation"
+    },
+    "title": {
+      "en": "Learning people use the next morning.",
+      "fr": "Des apprentissages utiles dès le lendemain."
+    },
+    "lead": {
+      "en": "Six programs for board members, leaders, staff, volunteers and job seekers. Interactive, practical, tailored to your organization and delivered in English or French.",
+      "fr": "Six programmes pour les administrateurs, les cadres, le personnel, les bénévoles et les chercheurs d’emploi. Interactifs, pratiques, adaptés à votre organisme et offerts en français ou en anglais."
+    },
+    "image": "/media/photos/s-trainer.webp",
+    "imageAlt": {
+      "en": "A facilitator speaking to a group during a workshop",
+      "fr": "Un animateur s’adresse à un groupe pendant un atelier"
+    }
   },
-  "programCard": {
-    "text": "Duration",
-    "text2": "Participants",
-    "text3": "Format",
-    "subheading": "Learning Objectives",
-    "subheading2": "Key Topics Covered",
-    "subheading3": "Expected Outcomes"
+  "approachTitle": {
+    "en": "How we teach",
+    "fr": "Notre façon d’enseigner"
   },
-  "approaches": [
+  "approach": [
     {
-      "title": "Interactive Learning",
-      "description": "Engaging workshops that combine theory with practical exercises and real-world case studies",
-      "icon": "ri-presentation-line",
-      "color": "blue"
+      "title": {
+        "en": "Interactive",
+        "fr": "Interactive"
+      },
+      "text": {
+        "en": "Theory joined with exercises and real case studies.",
+        "fr": "La théorie jumelée à des exercices et à des études de cas réelles."
+      }
     },
     {
-      "title": "Customized Content",
-      "description": "Training programs tailored to your organization's specific needs, context, and challenges",
-      "icon": "ri-settings-line",
-      "color": "green"
+      "title": {
+        "en": "Tailored",
+        "fr": "Sur mesure"
+      },
+      "text": {
+        "en": "Content built around your context and challenges.",
+        "fr": "Un contenu conçu selon votre contexte et vos défis."
+      }
     },
     {
-      "title": "Expert Facilitation",
-      "description": "Led by experienced professionals with deep expertise in organizational development",
-      "icon": "ri-user-star-line",
-      "color": "purple"
+      "title": {
+        "en": "Practical",
+        "fr": "Pratique"
+      },
+      "text": {
+        "en": "Skills participants can apply right away.",
+        "fr": "Des compétences applicables immédiatement."
+      }
     },
     {
-      "title": "Practical Application",
-      "description": "Focus on immediately applicable skills and knowledge that participants can use right away",
-      "icon": "ri-tools-line",
-      "color": "orange"
+      "title": {
+        "en": "Supported",
+        "fr": "Accompagnée"
+      },
+      "text": {
+        "en": "Coaching after the session so new skills stick.",
+        "fr": "Un accompagnement après la séance pour ancrer les acquis."
+      }
     },
     {
-      "title": "Ongoing Support",
-      "description": "Post-training coaching and support to ensure successful implementation of new skills",
-      "icon": "ri-support-line",
-      "color": "red"
-    },
-    {
-      "title": "Bilingual Delivery",
-      "description": "Training available in both English and French to serve diverse communities",
-      "icon": "ri-translate-line",
-      "color": "teal"
+      "title": {
+        "en": "Bilingual",
+        "fr": "Bilingue"
+      },
+      "text": {
+        "en": "Every program offered in English and in French.",
+        "fr": "Chaque programme offert en français et en anglais."
+      }
     }
   ],
-  "trainingApproachSection": {
-    "heading": "Our Training Approach",
-    "text": "Evidence-based, interactive training methodologies that ensure effective learning and skill development"
-  },
-  "benefitsSection": {
-    "heading": "Benefits of Professional Development",
-    "text": "Investing in professional development training creates lasting positive impact for individuals, teams, and organizations as a whole.",
-    "subheading": "Enhanced Performance",
-    "text2": "Improved skills and knowledge lead to better job performance and organizational effectiveness",
-    "subheading2": "Stronger Leadership",
-    "text3": "Develop confident, capable leaders who can guide organizations through challenges and change",
-    "subheading3": "Better Governance",
-    "text4": "Improved board governance and organizational oversight through proper training and development",
-    "subheading4": "Career Advancement",
-    "text5": "Enhanced employability and career prospects through professional skill development",
-    "image": "https://readdy.ai/api/search-image?query=Professional%20development%20success%2C%20Black%20team%20celebrating%20achievement%2C%20workplace%20training%20results%2C%20career%20advancement%2C%20organizational%20growth%2C%20modern%20office%20environment&width=600&height=400&seq=training-benefits&orientation=landscape",
-    "imageAlt": "Training Benefits"
-  },
-  "ctasection": {
-    "heading": "Ready to Invest in Professional Development?",
-    "text": "Contact us to discuss customized training solutions that meet your organization's specific needs and goals.",
-    "text2": "Schedule Training Consultation",
-    "text3": "View All Services"
-  },
-  "trainingPrograms": [
+  "programs": [
     {
-      "title": "Board Governance Training",
-      "description": "Comprehensive training program designed to enhance board effectiveness, governance practices, and strategic oversight capabilities.",
-      "duration": "2-3 Days",
-      "participants": "Board Members",
-      "format": "Workshop",
-      "color": "blue",
-      "icon": "ri-shield-check-line",
-      "image": "https://readdy.ai/api/search-image?query=Professional%20board%20meeting%20training%20session%2C%20Black%20board%20members%2C%20governance%20workshop%2C%20modern%20conference%20room%2C%20facilitator%20presenting%2C%20collaborative%20environment&width=400&height=300&seq=board-training&orientation=landscape",
+      "id": "board-governance",
+      "image": "/media/photos/s-board-table.webp",
+      "title": {
+        "en": "Board Governance Training",
+        "fr": "Formation sur la gouvernance des conseils"
+      },
+      "summary": {
+        "en": "Helps board members understand their roles, oversee strategy and finances, and run effective meetings.",
+        "fr": "Aide les administrateurs à comprendre leur rôle, à superviser la stratégie et les finances et à tenir des réunions efficaces."
+      },
+      "duration": {
+        "en": "2 to 3 days",
+        "fr": "2 à 3 jours"
+      },
+      "audience": {
+        "en": "Board members",
+        "fr": "Membres de conseils"
+      },
+      "format": {
+        "en": "Workshop",
+        "fr": "Atelier"
+      },
       "objectives": [
-        "Understand roles and responsibilities of board members",
-        "Develop effective governance policies and procedures",
-        "Enhance strategic planning and oversight capabilities",
-        "Improve board meeting effectiveness and decision-making",
-        "Strengthen fiduciary responsibilities and legal compliance"
+        {
+          "en": "Understand the roles and responsibilities of board members",
+          "fr": "Comprendre les rôles et responsabilités des administrateurs"
+        },
+        {
+          "en": "Strengthen strategic and financial oversight",
+          "fr": "Renforcer la supervision stratégique et financière"
+        },
+        {
+          "en": "Run better meetings and make better decisions",
+          "fr": "Mieux tenir les réunions et mieux décider"
+        },
+        {
+          "en": "Meet fiduciary and legal duties",
+          "fr": "Remplir les obligations fiduciaires et légales"
+        }
       ],
       "topics": [
-        "Board Roles and Responsibilities",
-        "Governance Best Practices",
-        "Strategic Planning Oversight",
-        "Financial Oversight and Accountability",
-        "Risk Management",
-        "Board Meeting Management",
-        "Conflict of Interest Policies",
-        "Executive Director Evaluation"
+        {
+          "en": "Governance best practices",
+          "fr": "Pratiques exemplaires de gouvernance"
+        },
+        {
+          "en": "Financial oversight and accountability",
+          "fr": "Supervision financière et reddition de comptes"
+        },
+        {
+          "en": "Risk management",
+          "fr": "Gestion des risques"
+        },
+        {
+          "en": "Conflict of interest",
+          "fr": "Conflits d’intérêts"
+        },
+        {
+          "en": "Evaluating the executive director",
+          "fr": "Évaluation de la direction générale"
+        },
+        {
+          "en": "Board meeting management",
+          "fr": "Gestion des réunions du conseil"
+        }
       ],
-      "outcomes": "Participants will gain comprehensive understanding of effective board governance, develop practical skills for board leadership, and create action plans for improving their organization's governance practices."
+      "outcome": {
+        "en": "An action plan to improve your organization’s governance.",
+        "fr": "Un plan d’action pour améliorer la gouvernance de votre organisme."
+      }
     },
     {
-      "title": "Leadership Development Program",
-      "description": "Strategic leadership training focused on developing essential management and leadership skills for organizational excellence.",
-      "duration": "1-2 Days",
-      "participants": "Senior Management",
-      "format": "Interactive Workshop",
-      "color": "green",
-      "icon": "ri-user-star-line",
-      "image": "https://readdy.ai/api/search-image?query=Leadership%20development%20workshop%2C%20Black%20professional%20facilitator%20training%20executives%2C%20management%20skills%20development%2C%20modern%20training%20room%2C%20interactive%20session&width=400&height=300&seq=leadership-training&orientation=landscape",
+      "id": "leadership",
+      "image": "/media/photos/s-leader-chair.webp",
+      "title": {
+        "en": "Leadership Development",
+        "fr": "Développement du leadership"
+      },
+      "summary": {
+        "en": "Builds the management and leadership skills that move teams and organizations forward.",
+        "fr": "Développe les compétences de gestion et de leadership qui font avancer les équipes et les organisations."
+      },
+      "duration": {
+        "en": "1 to 2 days",
+        "fr": "1 à 2 jours"
+      },
+      "audience": {
+        "en": "Senior managers",
+        "fr": "Cadres supérieurs"
+      },
+      "format": {
+        "en": "Interactive workshop",
+        "fr": "Atelier interactif"
+      },
       "objectives": [
-        "Develop authentic leadership style and presence",
-        "Enhance communication and interpersonal skills",
-        "Master change management and organizational transformation",
-        "Build high-performing teams and foster collaboration",
-        "Strengthen decision-making and problem-solving abilities"
+        {
+          "en": "Develop your own leadership style",
+          "fr": "Développer votre propre style de leadership"
+        },
+        {
+          "en": "Communicate and resolve conflict",
+          "fr": "Communiquer et résoudre les conflits"
+        },
+        {
+          "en": "Lead change",
+          "fr": "Mener le changement"
+        },
+        {
+          "en": "Build high-performing teams",
+          "fr": "Bâtir des équipes performantes"
+        }
       ],
       "topics": [
-        "Leadership Styles and Emotional Intelligence",
-        "Strategic Thinking and Vision Development",
-        "Team Building and Motivation",
-        "Communication and Conflict Resolution",
-        "Change Management",
-        "Performance Management",
-        "Delegation and Empowerment",
-        "Innovation and Creativity"
+        {
+          "en": "Emotional intelligence",
+          "fr": "Intelligence émotionnelle"
+        },
+        {
+          "en": "Strategic thinking and vision",
+          "fr": "Pensée stratégique et vision"
+        },
+        {
+          "en": "Team building and motivation",
+          "fr": "Esprit d’équipe et motivation"
+        },
+        {
+          "en": "Change management",
+          "fr": "Gestion du changement"
+        },
+        {
+          "en": "Performance management",
+          "fr": "Gestion du rendement"
+        },
+        {
+          "en": "Delegation",
+          "fr": "Délégation"
+        }
       ],
-      "outcomes": "Leaders will develop enhanced self-awareness, improved management capabilities, and practical tools for driving organizational success and team performance."
+      "outcome": {
+        "en": "Greater self-awareness and practical tools to lead your team.",
+        "fr": "Une meilleure connaissance de soi et des outils concrets pour diriger votre équipe."
+      }
     },
     {
-      "title": "Employment Readiness Training",
-      "description": "Comprehensive job preparation program designed to enhance employability and career development prospects.",
-      "duration": "4-6 Weeks",
-      "participants": "Job Seekers",
-      "format": "Multi-session Program",
-      "color": "purple",
-      "icon": "ri-briefcase-line",
-      "image": "https://readdy.ai/api/search-image?query=Employment%20readiness%20training%20session%2C%20Black%20job%20seekers%2C%20career%20development%20workshop%2C%20professional%20skills%20training%2C%20modern%20classroom%20environment&width=400&height=300&seq=employment-training&orientation=landscape",
+      "id": "employment-readiness",
+      "image": "/media/photos/s-mentor.webp",
+      "title": {
+        "en": "Employment Readiness Program",
+        "fr": "Programme de préparation à l’emploi"
+      },
+      "summary": {
+        "en": "A multi-session program that prepares job seekers to search, apply and succeed at work.",
+        "fr": "Un programme en plusieurs séances qui prépare les chercheurs d’emploi à chercher, postuler et réussir au travail."
+      },
+      "duration": {
+        "en": "4 to 6 weeks",
+        "fr": "4 à 6 semaines"
+      },
+      "audience": {
+        "en": "Job seekers",
+        "fr": "Chercheurs d’emploi"
+      },
+      "format": {
+        "en": "Multi-session program",
+        "fr": "Programme en plusieurs séances"
+      },
       "objectives": [
-        "Develop effective job search strategies and techniques",
-        "Create compelling resumes and cover letters",
-        "Master interview skills and professional presentation",
-        "Build networking and relationship-building capabilities",
-        "Enhance workplace readiness and professional skills"
+        {
+          "en": "Use effective job-search strategies",
+          "fr": "Utiliser des stratégies de recherche d’emploi efficaces"
+        },
+        {
+          "en": "Write strong résumés and cover letters",
+          "fr": "Rédiger des CV et des lettres de présentation convaincants"
+        },
+        {
+          "en": "Succeed in interviews",
+          "fr": "Réussir les entrevues"
+        },
+        {
+          "en": "Build a professional network",
+          "fr": "Bâtir un réseau professionnel"
+        }
       ],
       "topics": [
-        "Resume and Cover Letter Writing",
-        "Interview Preparation and Practice",
-        "Job Search Strategies",
-        "Networking and Professional Relationships",
-        "Workplace Communication",
-        "Professional Etiquette",
-        "Career Planning and Goal Setting",
-        "Digital Literacy and Online Presence"
+        {
+          "en": "Résumé and cover letter writing",
+          "fr": "Rédaction du CV et de la lettre de présentation"
+        },
+        {
+          "en": "Interview practice",
+          "fr": "Pratique d’entrevue"
+        },
+        {
+          "en": "Networking",
+          "fr": "Réseautage"
+        },
+        {
+          "en": "Workplace communication",
+          "fr": "Communication au travail"
+        },
+        {
+          "en": "Professional etiquette",
+          "fr": "Savoir-être professionnel"
+        },
+        {
+          "en": "Digital literacy and online presence",
+          "fr": "Compétences numériques et présence en ligne"
+        }
       ],
-      "outcomes": "Participants will gain confidence in job searching, develop professional presentation skills, and create personalized career action plans for successful employment."
+      "outcome": {
+        "en": "Confidence in the job search and a personal career action plan.",
+        "fr": "De l’assurance dans la recherche d’emploi et un plan d’action de carrière personnel."
+      }
     },
     {
-      "title": "Skills Development Workshops",
-      "description": "Targeted skill-building sessions focused on specific competencies needed for professional and organizational success.",
-      "duration": "1 Day",
-      "participants": "Staff & Volunteers",
-      "format": "Hands-on Workshop",
-      "color": "orange",
-      "icon": "ri-tools-line",
-      "image": "https://readdy.ai/api/search-image?query=Professional%20skills%20workshop%2C%20hands-on%20training%20session%2C%20Black%20participants%20learning%2C%20interactive%20skill%20development%2C%20modern%20training%20facility&width=400&height=300&seq=skills-workshop&orientation=landscape",
+      "id": "skills-workshops",
+      "image": "/media/photos/s-whiteboard-red.webp",
+      "title": {
+        "en": "Skills Development Workshops",
+        "fr": "Ateliers de développement des compétences"
+      },
+      "summary": {
+        "en": "Focused, hands-on sessions on the skills staff and volunteers use every day.",
+        "fr": "Des séances pratiques et ciblées sur les compétences que le personnel et les bénévoles utilisent chaque jour."
+      },
+      "duration": {
+        "en": "1 day",
+        "fr": "1 jour"
+      },
+      "audience": {
+        "en": "Staff and volunteers",
+        "fr": "Personnel et bénévoles"
+      },
+      "format": {
+        "en": "Hands-on workshop",
+        "fr": "Atelier pratique"
+      },
       "objectives": [
-        "Develop specific technical and soft skills",
-        "Enhance productivity and work efficiency",
-        "Improve communication and collaboration abilities",
-        "Build problem-solving and critical thinking skills",
-        "Strengthen project management capabilities"
+        {
+          "en": "Build specific practical skills",
+          "fr": "Acquérir des compétences pratiques précises"
+        },
+        {
+          "en": "Work more productively",
+          "fr": "Travailler de façon plus productive"
+        },
+        {
+          "en": "Collaborate and communicate better",
+          "fr": "Mieux collaborer et communiquer"
+        },
+        {
+          "en": "Manage projects",
+          "fr": "Gérer des projets"
+        }
       ],
       "topics": [
-        "Communication and Presentation Skills",
-        "Project Management Fundamentals",
-        "Time Management and Productivity",
-        "Customer Service Excellence",
-        "Teamwork and Collaboration",
-        "Problem-Solving Techniques",
-        "Technology and Digital Skills",
-        "Quality Improvement Methods"
+        {
+          "en": "Communication and presentation",
+          "fr": "Communication et présentation"
+        },
+        {
+          "en": "Project management basics",
+          "fr": "Notions de gestion de projet"
+        },
+        {
+          "en": "Time management",
+          "fr": "Gestion du temps"
+        },
+        {
+          "en": "Customer service",
+          "fr": "Service à la clientèle"
+        },
+        {
+          "en": "Problem solving",
+          "fr": "Résolution de problèmes"
+        },
+        {
+          "en": "Digital skills",
+          "fr": "Compétences numériques"
+        }
       ],
-      "outcomes": "Participants will acquire practical skills immediately applicable to their work, improved confidence in their abilities, and enhanced contribution to organizational success."
+      "outcome": {
+        "en": "Skills participants can use at work the very next day.",
+        "fr": "Des compétences que les participants peuvent appliquer dès le lendemain."
+      }
     },
     {
-      "title": "Organizational Training Programs",
-      "description": "Customized training solutions designed to address specific organizational needs and capacity-building requirements.",
-      "duration": "Flexible",
-      "participants": "All Staff",
-      "format": "Customized",
-      "color": "red",
-      "icon": "ri-building-line",
-      "image": "https://readdy.ai/api/search-image?query=Organizational%20training%20program%2C%20company-wide%20workshop%20with%20Black%20employees%2C%20professional%20development%20session%2C%20Black%20employees%2C%20modern%20corporate%20training%20room&width=400&height=300&seq=org-training&orientation=landscape",
+      "id": "organizational-training",
+      "image": "/media/photos/s-community-workshop.webp",
+      "title": {
+        "en": "Organizational Training Programs",
+        "fr": "Programmes de formation organisationnelle"
+      },
+      "summary": {
+        "en": "Custom training built around your organization’s policies, culture and goals.",
+        "fr": "Une formation sur mesure, conçue autour des politiques, de la culture et des objectifs de votre organisme."
+      },
+      "duration": {
+        "en": "Flexible",
+        "fr": "Flexible"
+      },
+      "audience": {
+        "en": "All staff",
+        "fr": "Tout le personnel"
+      },
+      "format": {
+        "en": "Custom",
+        "fr": "Sur mesure"
+      },
       "objectives": [
-        "Address specific organizational capacity gaps",
-        "Align staff skills with organizational goals",
-        "Improve overall organizational performance",
-        "Foster a culture of continuous learning",
-        "Enhance employee engagement and retention"
+        {
+          "en": "Close specific capacity gaps",
+          "fr": "Combler des lacunes précises"
+        },
+        {
+          "en": "Align skills with organizational goals",
+          "fr": "Aligner les compétences sur les objectifs de l’organisme"
+        },
+        {
+          "en": "Build a culture of learning",
+          "fr": "Bâtir une culture d’apprentissage"
+        },
+        {
+          "en": "Keep staff engaged",
+          "fr": "Favoriser l’engagement du personnel"
+        }
       ],
       "topics": [
-        "Organizational Culture and Values",
-        "Policy and Procedure Training",
-        "Customer Service Standards",
-        "Health and Safety Protocols",
-        "Diversity and Inclusion",
-        "Ethics and Professional Conduct",
-        "Technology and System Training",
-        "Quality Assurance and Standards"
+        {
+          "en": "Policies and procedures",
+          "fr": "Politiques et procédures"
+        },
+        {
+          "en": "Health and safety",
+          "fr": "Santé et sécurité"
+        },
+        {
+          "en": "Diversity and inclusion",
+          "fr": "Diversité et inclusion"
+        },
+        {
+          "en": "Ethics and conduct",
+          "fr": "Éthique et conduite"
+        },
+        {
+          "en": "Customer service standards",
+          "fr": "Normes de service à la clientèle"
+        },
+        {
+          "en": "Quality assurance",
+          "fr": "Assurance de la qualité"
+        }
       ],
-      "outcomes": "Organizations will see improved staff performance, better alignment with organizational goals, enhanced workplace culture, and increased operational effectiveness."
+      "outcome": {
+        "en": "Staff aligned with your goals and a stronger workplace culture.",
+        "fr": "Un personnel aligné sur vos objectifs et une culture de travail renforcée."
+      }
     },
     {
-      "title": "Professional Development Planning",
-      "description": "Strategic career development program focused on creating personalized professional growth pathways.",
-      "duration": "2 Days",
-      "participants": "Individual Professionals",
-      "format": "Coaching & Workshop",
-      "color": "teal",
-      "icon": "ri-roadmap-line",
-      "image": "https://readdy.ai/api/search-image?query=Professional%20development%20planning%20session%20with%20a%20Black%20career%20coach%2C%20career%20coaching%2C%20individual%20consultation%2C%20professional%20growth%20planning%2C%20modern%20office%20consultation%20room&width=400&height=300&seq=prof-development&orientation=landscape",
+      "id": "professional-development",
+      "image": "/media/photos/s-coaching.webp",
+      "title": {
+        "en": "Professional Development Planning",
+        "fr": "Planification du perfectionnement professionnel"
+      },
+      "summary": {
+        "en": "Coaching that helps individual professionals map their next steps and grow.",
+        "fr": "Un accompagnement qui aide chaque professionnel à tracer ses prochaines étapes et à progresser."
+      },
+      "duration": {
+        "en": "2 days",
+        "fr": "2 jours"
+      },
+      "audience": {
+        "en": "Individual professionals",
+        "fr": "Professionnels"
+      },
+      "format": {
+        "en": "Coaching and workshop",
+        "fr": "Accompagnement et atelier"
+      },
       "objectives": [
-        "Assess current skills and competencies",
-        "Identify career goals and development opportunities",
-        "Create personalized professional development plans",
-        "Develop strategies for skill enhancement",
-        "Build networks and mentoring relationships"
+        {
+          "en": "Assess your skills",
+          "fr": "Évaluer vos compétences"
+        },
+        {
+          "en": "Set career goals",
+          "fr": "Fixer des objectifs de carrière"
+        },
+        {
+          "en": "Write a development plan",
+          "fr": "Rédiger un plan de perfectionnement"
+        },
+        {
+          "en": "Find mentors and networks",
+          "fr": "Trouver des mentors et des réseaux"
+        }
       ],
       "topics": [
-        "Skills Assessment and Gap Analysis",
-        "Career Goal Setting and Planning",
-        "Professional Development Strategies",
-        "Networking and Relationship Building",
-        "Mentoring and Coaching",
-        "Continuing Education Options",
-        "Performance Improvement Planning",
-        "Work-Life Balance and Wellness"
+        {
+          "en": "Skills gap analysis",
+          "fr": "Analyse des écarts de compétences"
+        },
+        {
+          "en": "Goal setting",
+          "fr": "Établissement d’objectifs"
+        },
+        {
+          "en": "Mentoring and coaching",
+          "fr": "Mentorat et accompagnement"
+        },
+        {
+          "en": "Continuing education",
+          "fr": "Formation continue"
+        },
+        {
+          "en": "Networking",
+          "fr": "Réseautage"
+        },
+        {
+          "en": "Work-life balance",
+          "fr": "Équilibre travail-vie personnelle"
+        }
       ],
-      "outcomes": "Individuals will have clear career direction, personalized development plans, enhanced self-awareness, and practical strategies for achieving professional goals."
+      "outcome": {
+        "en": "A clear direction and a personal development plan.",
+        "fr": "Une orientation claire et un plan de perfectionnement personnel."
+      }
     }
-  ],
-  "page": {
-    "text": "Loading...",
-    "heading": "Comprehensive Training Solutions",
-    "text2": "Professional development programs designed to build capacity, enhance skills, and drive organizational success"
-  }
+  ]
 }

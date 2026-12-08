@@ -13,7 +13,7 @@ media_folder: "public/media/uploads"
 public_folder: "/media/uploads"
 collections:
   - name: "updates"
-    label: "1. Announcements"
+    label: "1. Announcement"
     files:
       - name: "announcement"
         label: "Announcement (English and French)"
@@ -28,7 +28,7 @@ collections:
             date_format: "YYYY-MM-DD"
             format: "YYYY-MM-DD"
           - name: "en"
-            label: "English version"
+            label: "English"
             required: false
             widget: "object"
             fields:
@@ -73,7 +73,7 @@ collections:
                       required: false
                       widget: "text"
           - name: "fr"
-            label: "French version"
+            label: "Français (French)"
             required: false
             widget: "object"
             fields:
@@ -118,118 +118,582 @@ collections:
                       required: false
                       widget: "text"
   - name: "pages"
-    label: "2. Pages (text and pictures)"
+    label: "2. Pages (text and pictures, English and French)"
     files:
       - name: "page-home"
         label: "Home page"
         file: "src/content/pages/home.json"
         format: "json"
         fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "description"
+                label: "Description (120 to 160 characters)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
           - name: "hero"
             label: "Top banner"
             required: false
             widget: "object"
             fields:
-              - name: "backgroundImage"
-                label: "Background picture"
+              - name: "eyebrow"
+                label: "Eyebrow"
                 required: false
-                widget: "image"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "title"
                 label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+              - name: "imageAlt"
+                label: "What the picture shows (for screen readers)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "image2"
+                label: "Image2"
+                required: false
+                widget: "image"
+              - name: "image2Alt"
+                label: "Image2 alt"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "facts"
+            label: "Facts"
+            required: false
+            widget: "list"
+            summary: "{{fields.label}}"
+            fields:
+              - name: "value"
+                label: "Value"
                 required: false
                 widget: "string"
               - name: "label"
                 label: "Label"
                 required: false
-                widget: "string"
-              - name: "heading"
-                label: "Heading (for a section)"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "introTitle"
+            label: "Intro title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
-              - name: "label2"
-                label: "Label2"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
-              - name: "text2"
-                label: "Text2"
+          - name: "intro"
+            label: "Intro"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "text"
-              - name: "label3"
-                label: "Label3"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+          - name: "servicesTitle"
+            label: "Services title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
-              - name: "label4"
-                label: "Label4"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
-              - name: "label5"
-                label: "Label5"
+          - name: "servicesLead"
+            label: "Services lead"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "text"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+          - name: "ubuntu"
+            label: "Ubuntu"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
-              - name: "label6"
-                label: "Label6"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
-              - name: "label7"
-                label: "Label7"
+          - name: "ubuntuNote"
+            label: "Ubuntu note"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "methodTitle"
+            label: "Method title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "founderTitle"
+            label: "Founder title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "founderText"
+            label: "Founder text"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "text"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+          - name: "trainingTitle"
+            label: "Training title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "trainingLead"
+            label: "Training lead"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+          - name: "sectorsTitle"
+            label: "Sectors title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "galleryTitle"
+            label: "Gallery title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "galleryLead"
+            label: "Gallery lead"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "galleryPhotos"
+            label: "Gallery photos"
+            required: false
+            widget: "list"
+            field:
+              name: "item"
+              label: "Item"
+              required: false
+              widget: "image"
+          - name: "ctaTitle"
+            label: "Cta title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "ctaText"
+            label: "Cta text"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+      - name: "page-about"
+        label: "About us"
+        file: "src/content/pages/about.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "description"
+                label: "Description (120 to 160 characters)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+          - name: "hero"
+            label: "Top banner"
+            required: false
+            widget: "object"
+            fields:
+              - name: "eyebrow"
+                label: "Eyebrow"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+              - name: "imageAlt"
+                label: "What the picture shows (for screen readers)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "storyTitle"
+            label: "Story title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "story"
+            label: "Story"
+            required: false
+            widget: "list"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "text"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
           - name: "mission"
             label: "Mission"
             required: false
             widget: "object"
             fields:
-              - name: "heading2"
-                label: "Heading2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text4"
-                label: "Text4"
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "text"
-              - name: "subheading2"
-                label: "Subheading2"
-                required: false
-                widget: "string"
-              - name: "text5"
-                label: "Text5"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "text"
-          - name: "servicesSection"
-            label: "Services section"
+          - name: "vision"
+            label: "Vision"
             required: false
             widget: "object"
             fields:
-              - name: "heading3"
-                label: "Heading3"
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "text"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+          - name: "ubuntu"
+            label: "Ubuntu"
+            required: false
+            widget: "object"
+            fields:
+              - name: "word"
+                label: "Word"
                 required: false
                 widget: "string"
-              - name: "text6"
-                label: "Text6"
+              - name: "text"
+                label: "Text"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "note"
+                label: "Note"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "structureTitle"
+            label: "Structure title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
-              - name: "text7"
-                label: "Text7"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
-              - name: "text8"
-                label: "Text8"
+          - name: "structureLead"
+            label: "Structure lead"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
-                widget: "string"
-          - name: "services"
-            label: "Services"
+                widget: "text"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+          - name: "structure"
+            label: "Structure"
             required: false
             widget: "list"
             summary: "{{fields.title}}"
@@ -237,53 +701,59 @@ collections:
               - name: "title"
                 label: "Title"
                 required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "text"
+                label: "Text"
                 required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-          - name: "about"
-            label: "About"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+          - name: "leader"
+            label: "Leader"
             required: false
             widget: "object"
             fields:
-              - name: "heading4"
-                label: "Heading4"
+              - name: "name"
+                label: "Name"
                 required: false
                 widget: "string"
-              - name: "text9"
-                label: "Text9"
-                required: false
-                widget: "text"
-              - name: "label8"
-                label: "Label8"
+              - name: "nameFr"
+                label: "Name in French"
                 required: false
                 widget: "string"
-              - name: "label9"
-                label: "Label9"
+              - name: "credentials"
+                label: "Credentials"
                 required: false
                 widget: "string"
-              - name: "label10"
-                label: "Label10"
+              - name: "role"
+                label: "Role"
                 required: false
-                widget: "string"
-              - name: "text10"
-                label: "Text10"
-                required: false
-                widget: "string"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "image"
                 label: "Picture"
                 required: false
@@ -291,405 +761,40 @@ collections:
               - name: "imageAlt"
                 label: "What the picture shows (for screen readers)"
                 required: false
-                widget: "string"
-          - name: "trainingSection"
-            label: "Training section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading5"
-                label: "Heading5"
-                required: false
-                widget: "string"
-              - name: "text11"
-                label: "Text11"
-                required: false
-                widget: "string"
-              - name: "text12"
-                label: "Text12"
-                required: false
-                widget: "string"
-              - name: "label11"
-                label: "Label11"
-                required: false
-                widget: "string"
-              - name: "label12"
-                label: "Label12"
-                required: false
-                widget: "string"
-              - name: "subheading3"
-                label: "Subheading3"
-                required: false
-                widget: "string"
-              - name: "text13"
-                label: "Text13"
-                required: false
-                widget: "string"
-          - name: "programs"
-            label: "Programs"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "duration"
-                label: "Duration"
-                required: false
-                widget: "string"
-              - name: "participants"
-                label: "Participants"
-                required: false
-                widget: "string"
-              - name: "topics"
-                label: "Topics"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "bio"
+                label: "Bio"
                 required: false
                 widget: "list"
-                field:
-                  name: "item"
-                  label: "Item"
-                  required: false
-                  widget: "string"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-          - name: "policiesSection"
-            label: "Policies section"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+          - name: "valuesTitle"
+            label: "Values title"
             required: false
             widget: "object"
             fields:
-              - name: "heading6"
-                label: "Heading6"
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
-              - name: "text14"
-                label: "Text14"
-                required: false
-                widget: "string"
-              - name: "text15"
-                label: "Text15"
-                required: false
-                widget: "string"
-              - name: "text16"
-                label: "Text16"
-                required: false
-                widget: "string"
-          - name: "policies"
-            label: "Policies"
-            required: false
-            widget: "list"
-            field:
-              name: "item"
-              label: "Item"
-              required: false
-              widget: "string"
-          - name: "gallerySection"
-            label: "Gallery section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading7"
-                label: "Heading7"
-                required: false
-                widget: "string"
-              - name: "text17"
-                label: "Text17"
-                required: false
-                widget: "string"
-              - name: "text18"
-                label: "Text18"
-                required: false
-                widget: "string"
-          - name: "galleryPreview"
-            label: "Gallery preview"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-          - name: "contact"
-            label: "Contact"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading8"
-                label: "Heading8"
-                required: false
-                widget: "string"
-              - name: "text19"
-                label: "Text19"
-                required: false
-                widget: "text"
-              - name: "subheading4"
-                label: "Subheading4"
-                required: false
-                widget: "string"
-              - name: "text20"
-                label: "Text20"
-                required: false
-                widget: "string"
-              - name: "subheading5"
-                label: "Subheading5"
-                required: false
-                widget: "string"
-              - name: "text21"
-                label: "Text21"
-                required: false
-                widget: "string"
-              - name: "subheading6"
-                label: "Subheading6"
-                required: false
-                widget: "string"
-              - name: "text22"
-                label: "Text22"
-                required: false
-                widget: "string"
-              - name: "text23"
-                label: "Text23"
-                required: false
-                widget: "string"
-          - name: "clients"
-            label: "Clients"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading9"
-                label: "Heading9"
-                required: false
-                widget: "string"
-              - name: "text24"
-                label: "Text24"
-                required: false
-                widget: "string"
-          - name: "clientList"
-            label: "Client list"
-            required: false
-            widget: "list"
-            field:
-              name: "item"
-              label: "Item"
-              required: false
-              widget: "string"
-      - name: "page-about"
-        label: "About page"
-        file: "src/content/pages/about.json"
-        format: "json"
-        fields:
-          - name: "hero"
-            label: "Top banner"
-            required: false
-            widget: "object"
-            fields:
-              - name: "backgroundImage"
-                label: "Background picture"
-                required: false
-                widget: "image"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "companyOverview"
-            label: "Company overview"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "text"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "text"
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text4"
-                label: "Text4"
-                required: false
-                widget: "text"
-              - name: "subheading2"
-                label: "Subheading2"
-                required: false
-                widget: "string"
-              - name: "text5"
-                label: "Text5"
-                required: false
-                widget: "text"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-              - name: "imageAlt"
-                label: "What the picture shows (for screen readers)"
-                required: false
-                widget: "string"
-              - name: "text6"
-                label: "Text6"
-                required: false
-                widget: "string"
-              - name: "text7"
-                label: "Text7"
-                required: false
-                widget: "string"
-          - name: "leadershipSection"
-            label: "Leadership section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-              - name: "imageAlt"
-                label: "What the picture shows (for screen readers)"
-                required: false
-                widget: "string"
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-              - name: "text4"
-                label: "Text4"
-                required: false
-                widget: "text"
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-              - name: "label2"
-                label: "Label2"
-                required: false
-                widget: "string"
-              - name: "label3"
-                label: "Label3"
-                required: false
-                widget: "string"
-              - name: "label4"
-                label: "Label4"
-                required: false
-                widget: "string"
-              - name: "subheading2"
-                label: "Subheading2"
-                required: false
-                widget: "string"
-              - name: "text5"
-                label: "Text5"
-                required: false
-                widget: "text"
-              - name: "subheading3"
-                label: "Subheading3"
-                required: false
-                widget: "string"
-              - name: "text6"
-                label: "Text6"
-                required: false
-                widget: "text"
-              - name: "subheading4"
-                label: "Subheading4"
-                required: false
-                widget: "string"
-              - name: "text7"
-                label: "Text7"
-                required: false
-                widget: "text"
-          - name: "mediaItems"
-            label: "Media items"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "type"
-                label: "Kind of block"
-                required: false
-                hint: "paragraph = plain text; section = heading + text; list = bullet points."
-                widget: "string"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "thumbnail"
-                label: "Thumbnail"
-                required: false
-                widget: "image"
-              - name: "duration"
-                label: "Duration"
-                required: false
-                widget: "string"
-          - name: "mediaShowcaseSection"
-            label: "Media showcase section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
           - name: "values"
@@ -701,78 +806,126 @@ collections:
               - name: "title"
                 label: "Title"
                 required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "text"
+                label: "Text"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "officesTitle"
+            label: "Offices title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
                 widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+      - name: "page-approach"
+        label: "Our approach"
+        file: "src/content/pages/approach.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "description"
                 label: "Description (120 to 160 characters)"
                 required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
                 required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-          - name: "coreValuesSection"
-            label: "Core values section"
+                widget: "image"
+          - name: "hero"
+            label: "Top banner"
             required: false
             widget: "object"
             fields:
-              - name: "heading"
-                label: "Heading (for a section)"
+              - name: "eyebrow"
+                label: "Eyebrow"
                 required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "title"
+                label: "Title"
                 required: false
-                widget: "text"
-          - name: "approachSection"
-            label: "Approach section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
                 required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "text"
-              - name: "subheading2"
-                label: "Subheading2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-              - name: "subheading3"
-                label: "Subheading3"
-                required: false
-                widget: "string"
-              - name: "text4"
-                label: "Text4"
-                required: false
-                widget: "string"
-              - name: "subheading4"
-                label: "Subheading4"
-                required: false
-                widget: "string"
-              - name: "text5"
-                label: "Text5"
-                required: false
-                widget: "string"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
               - name: "image"
                 label: "Picture"
                 required: false
@@ -780,77 +933,31 @@ collections:
               - name: "imageAlt"
                 label: "What the picture shows (for screen readers)"
                 required: false
-                widget: "string"
-          - name: "clientCategories"
-            label: "Client categories"
-            required: false
-            widget: "list"
-            summary: "{{fields.category}}"
-            fields:
-              - name: "category"
-                label: "Category (id)"
-                required: false
-                widget: "string"
-              - name: "clients"
-                label: "Clients"
-                required: false
-                widget: "list"
-                field:
-                  name: "item"
-                  label: "Item"
-                  required: false
-                  widget: "string"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-          - name: "clientSuccessSection"
-            label: "Client success section"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "principlesTitle"
+            label: "Principles title"
             required: false
             widget: "object"
             fields:
-              - name: "heading"
-                label: "Heading (for a section)"
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "achievements"
-            label: "Achievements"
-            required: false
-            widget: "list"
-            summary: "{{fields.label}}"
-            fields:
-              - name: "number"
-                label: "Number"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-          - name: "expertiseAreas"
-            label: "Expertise areas"
+          - name: "principles"
+            label: "Principles"
             required: false
             widget: "list"
             summary: "{{fields.title}}"
@@ -858,1166 +965,370 @@ collections:
               - name: "title"
                 label: "Title"
                 required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-          - name: "expertiseHighlightsSection"
-            label: "Expertise highlights section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "text"
                 label: "Text"
                 required: false
-                widget: "text"
-          - name: "expertiseAreasSection"
-            label: "Expertise areas section"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+          - name: "stepsTitle"
+            label: "Steps title"
             required: false
             widget: "object"
             fields:
-              - name: "text"
-                label: "Text"
+              - name: "en"
+                label: "English"
                 required: false
-                widget: "text"
-          - name: "page"
-            label: "Page"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-      - name: "page-services"
-        label: "Services page"
-        file: "src/content/pages/services.json"
-        format: "json"
-        fields:
-          - name: "hero"
-            label: "Top banner"
-            required: false
-            widget: "object"
-            fields:
-              - name: "backgroundImage"
-                label: "Background picture"
-                required: false
-                widget: "image"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-              - name: "label2"
-                label: "Label2"
-                required: false
-                widget: "string"
-              - name: "label3"
-                label: "Label3"
-                required: false
-                widget: "string"
-              - name: "label4"
-                label: "Label4"
-                required: false
-                widget: "string"
-          - name: "processes"
-            label: "Processes"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "step"
-                label: "Step"
-                required: false
-                widget: "string"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "duration"
-                label: "Duration"
-                required: false
-                widget: "string"
-          - name: "processSection"
-            label: "Process section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "serviceAreas"
-            label: "Service areas"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "details"
-                label: "Details"
-                required: false
-                widget: "list"
-                field:
-                  name: "item"
-                  label: "Item"
-                  required: false
-                  widget: "string"
-          - name: "serviceAreasSection"
-            label: "Service areas section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "industries"
-            label: "Industries"
-            required: false
-            widget: "list"
-            summary: "{{fields.name}}"
-            fields:
-              - name: "name"
-                label: "Name"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-          - name: "industryExpertiseSection"
-            label: "Industry expertise section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "services"
-            label: "Services"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "detailedDescription"
-                label: "Detailed description"
-                required: false
-                widget: "text"
-              - name: "features"
-                label: "Features"
-                required: false
-                widget: "list"
-                field:
-                  name: "item"
-                  label: "Item"
-                  required: false
-                  widget: "string"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-          - name: "page"
-            label: "Page"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "text"
-              - name: "heading2"
-                label: "Heading2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "text"
-              - name: "text4"
-                label: "Text4"
-                required: false
-                widget: "string"
-              - name: "text5"
-                label: "Text5"
-                required: false
-                widget: "string"
-      - name: "page-training"
-        label: "Training page"
-        file: "src/content/pages/training.json"
-        format: "json"
-        fields:
-          - name: "hero"
-            label: "Top banner"
-            required: false
-            widget: "object"
-            fields:
-              - name: "backgroundImage"
-                label: "Background picture"
-                required: false
-                widget: "image"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-              - name: "label2"
-                label: "Label2"
-                required: false
-                widget: "string"
-              - name: "label3"
-                label: "Label3"
-                required: false
-                widget: "string"
-              - name: "label4"
-                label: "Label4"
-                required: false
-                widget: "string"
-          - name: "programCard"
-            label: "Program card"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "subheading2"
-                label: "Subheading2"
-                required: false
-                widget: "string"
-              - name: "subheading3"
-                label: "Subheading3"
-                required: false
-                widget: "string"
-          - name: "approaches"
-            label: "Approaches"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-          - name: "trainingApproachSection"
-            label: "Training approach section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "benefitsSection"
-            label: "Benefits section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "text"
-              - name: "subheading2"
-                label: "Subheading2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "text"
-              - name: "subheading3"
-                label: "Subheading3"
-                required: false
-                widget: "string"
-              - name: "text4"
-                label: "Text4"
-                required: false
-                widget: "text"
-              - name: "subheading4"
-                label: "Subheading4"
-                required: false
-                widget: "string"
-              - name: "text5"
-                label: "Text5"
-                required: false
-                widget: "string"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-              - name: "imageAlt"
-                label: "What the picture shows (for screen readers)"
-                required: false
-                widget: "string"
-          - name: "ctasection"
-            label: "Ctasection"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-          - name: "trainingPrograms"
-            label: "Training programs"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "duration"
-                label: "Duration"
-                required: false
-                widget: "string"
-              - name: "participants"
-                label: "Participants"
-                required: false
-                widget: "string"
-              - name: "format"
-                label: "Format"
-                required: false
-                widget: "string"
-              - name: "color"
-                label: "Color"
-                required: false
-                widget: "string"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-              - name: "objectives"
-                label: "Objectives"
-                required: false
-                widget: "list"
-                field:
-                  name: "item"
-                  label: "Item"
-                  required: false
-                  widget: "string"
-              - name: "topics"
-                label: "Topics"
-                required: false
-                widget: "list"
-                field:
-                  name: "item"
-                  label: "Item"
-                  required: false
-                  widget: "string"
-              - name: "outcomes"
-                label: "Outcomes"
-                required: false
-                widget: "text"
-          - name: "page"
-            label: "Page"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "text"
-      - name: "page-gallery"
-        label: "Gallery page"
-        file: "src/content/pages/gallery.json"
-        format: "json"
-        fields:
-          - name: "photos"
-            label: "Photos"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "id"
-                label: "Id"
-                required: false
-                widget: "number"
-              - name: "category"
-                label: "Category (id)"
-                required: false
-                widget: "string"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "url"
-                label: "Web address or picture"
-                required: false
-                widget: "image"
-          - name: "galleryHero"
-            label: "Gallery hero"
-            required: false
-            widget: "object"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "categories"
-            label: "Category tabs"
-            required: false
-            widget: "list"
-            summary: "{{fields.name}}"
-            fields:
-              - name: "id"
-                label: "Id"
-                required: false
-                widget: "string"
-              - name: "name"
-                label: "Name"
-                required: false
-                widget: "string"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
                 widget: "string"
-          - name: "lightbox"
-            label: "Lightbox"
-            required: false
-            widget: "object"
-            fields:
-              - name: "imageAlt"
-                label: "What the picture shows (for screen readers)"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
-          - name: "page"
-            label: "Page"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-      - name: "page-policies"
-        label: "Policies page"
-        file: "src/content/pages/policies.json"
-        format: "json"
-        fields:
-          - name: "hero"
-            label: "Top banner"
-            required: false
-            widget: "object"
-            fields:
-              - name: "backgroundImage"
-                label: "Background picture"
-                required: false
-                widget: "image"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "policyCard"
-            label: "Policy card"
-            required: false
-            widget: "object"
-            fields:
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-          - name: "policies"
-            label: "Policies"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-              - name: "items"
-                label: "Bullet points (for a list)"
-                required: false
-                widget: "list"
-                field:
-                  name: "item"
-                  label: "Item"
-                  required: false
-                  widget: "string"
-          - name: "corePolicies"
-            label: "Core policies"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
           - name: "steps"
             label: "Steps"
             required: false
             widget: "list"
             summary: "{{fields.title}}"
             fields:
-              - name: "step"
-                label: "Step"
-                required: false
-                widget: "string"
               - name: "title"
                 label: "Title"
                 required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "time"
+                label: "Time"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "text"
+                label: "Text"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+          - name: "deliveryTitle"
+            label: "Delivery title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
                 widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "delivery"
+            label: "Delivery"
+            required: false
+            widget: "list"
+            summary: "{{fields.en}}"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+      - name: "page-sectors"
+        label: "Sectors we serve"
+        file: "src/content/pages/sectors.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "description"
                 label: "Description (120 to 160 characters)"
                 required: false
-                widget: "text"
-          - name: "policyDevelopmentProcess"
-            label: "Policy development process"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
                 required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "ctasection"
-            label: "Ctasection"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-          - name: "page"
-            label: "Page"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-      - name: "page-contact"
-        label: "Contact page"
-        file: "src/content/pages/contact.json"
-        format: "json"
-        fields:
+                widget: "image"
           - name: "hero"
             label: "Top banner"
             required: false
             widget: "object"
             fields:
-              - name: "backgroundImage"
-                label: "Background picture"
+              - name: "eyebrow"
+                label: "Eyebrow"
                 required: false
-                widget: "image"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "title"
                 label: "Title"
                 required: false
-                widget: "string"
-              - name: "heading"
-                label: "Heading (for a section)"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
                 required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
                 required: false
-                widget: "text"
-          - name: "contactMethods"
-            label: "Contact methods"
+                widget: "image"
+              - name: "imageAlt"
+                label: "What the picture shows (for screen readers)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "sectors"
+            label: "Sectors"
             required: false
             widget: "list"
             summary: "{{fields.title}}"
             fields:
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
               - name: "title"
                 label: "Title"
                 required: false
-                widget: "string"
-              - name: "info"
-                label: "Info"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+              - name: "text"
+                label: "Text"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "services"
+                label: "Services"
+                required: false
+                widget: "list"
+                field:
+                  name: "item"
+                  label: "Item"
+                  required: false
+                  widget: "string"
+          - name: "peopleTitle"
+            label: "People title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "people"
+            label: "People"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "text"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+      - name: "page-services"
+        label: "Services (and each service page)"
+        file: "src/content/pages/services.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "description"
                 label: "Description (120 to 160 characters)"
                 required: false
-                widget: "text"
-          - name: "contactInfo"
-            label: "Contact info"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+          - name: "hero"
+            label: "Top banner"
             required: false
             widget: "object"
             fields:
-              - name: "heading"
-                label: "Heading (for a section)"
+              - name: "eyebrow"
+                label: "Eyebrow"
                 required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "contactForm"
-            label: "Contact form"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "nameField"
-            label: "Name field"
-            required: false
-            widget: "object"
-            fields:
-              - name: "fieldLabel"
-                label: "Field label"
-                required: false
-                widget: "string"
-              - name: "placeholder"
-                label: "Placeholder"
-                required: false
-                widget: "string"
-          - name: "emailField"
-            label: "Email field"
-            required: false
-            widget: "object"
-            fields:
-              - name: "fieldLabel"
-                label: "Field label"
-                required: false
-                widget: "string"
-              - name: "placeholder"
-                label: "Placeholder"
-                required: false
-                widget: "string"
-          - name: "organizationField"
-            label: "Organization field"
-            required: false
-            widget: "object"
-            fields:
-              - name: "fieldLabel"
-                label: "Field label"
-                required: false
-                widget: "string"
-              - name: "placeholder"
-                label: "Placeholder"
-                required: false
-                widget: "string"
-          - name: "phoneField"
-            label: "Phone field"
-            required: false
-            widget: "object"
-            fields:
-              - name: "fieldLabel"
-                label: "Field label"
-                required: false
-                widget: "string"
-              - name: "placeholder"
-                label: "Placeholder"
-                required: false
-                widget: "string"
-          - name: "serviceField"
-            label: "Service field"
-            required: false
-            widget: "object"
-            fields:
-              - name: "fieldLabel"
-                label: "Field label"
-                required: false
-                widget: "string"
-              - name: "option"
-                label: "Option"
-                required: false
-                widget: "string"
-              - name: "option2"
-                label: "Option2"
-                required: false
-                widget: "string"
-              - name: "option3"
-                label: "Option3"
-                required: false
-                widget: "string"
-              - name: "option4"
-                label: "Option4"
-                required: false
-                widget: "string"
-              - name: "option5"
-                label: "Option5"
-                required: false
-                widget: "string"
-              - name: "option6"
-                label: "Option6"
-                required: false
-                widget: "string"
-              - name: "option7"
-                label: "Option7"
-                required: false
-                widget: "string"
-              - name: "option8"
-                label: "Option8"
-                required: false
-                widget: "string"
-          - name: "messageField"
-            label: "Message field"
-            required: false
-            widget: "object"
-            fields:
-              - name: "fieldLabel"
-                label: "Field label"
-                required: false
-                widget: "string"
-              - name: "placeholder"
-                label: "Placeholder"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "submissionStatusMessages"
-            label: "Submission status messages"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-          - name: "submitButton"
-            label: "Submit button"
-            required: false
-            widget: "object"
-            fields:
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-          - name: "mapSection"
-            label: "Map section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "mainOfficeMap"
-            label: "Main office map"
-            required: false
-            widget: "object"
-            fields:
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-              - name: "embedUrl"
-                label: "Embed url"
-                required: false
-                widget: "text"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "title"
                 label: "Title"
                 required: false
-                widget: "string"
-          - name: "satelliteOfficeMap"
-            label: "Satellite office map"
-            required: false
-            widget: "object"
-            fields:
-              - name: "subheading"
-                label: "Subheading"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
                 required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "embedUrl"
-                label: "Embed url"
-                required: false
-                widget: "text"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-          - name: "contactInformation"
-            label: "Contact information"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "mainOffice"
-            label: "Main office"
-            required: false
-            widget: "object"
-            fields:
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-              - name: "phoneLink"
-                label: "Phone link"
-                required: false
-                widget: "string"
-              - name: "link"
-                label: "Link"
-                required: false
-                widget: "string"
-              - name: "emailLink"
-                label: "Email link"
-                required: false
-                widget: "string"
-              - name: "link2"
-                label: "Link2"
-                required: false
-                widget: "string"
-              - name: "url"
-                label: "Web address or picture"
-                required: false
-                widget: "string"
-              - name: "link3"
-                label: "Link3"
-                required: false
-                widget: "string"
-              - name: "subheading2"
-                label: "Subheading2"
-                required: false
-                widget: "string"
-          - name: "satelliteOffice"
-            label: "Satellite office"
-            required: false
-            widget: "object"
-            fields:
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
-              - name: "phoneLink"
-                label: "Phone link"
-                required: false
-                widget: "string"
-              - name: "link"
-                label: "Link"
-                required: false
-                widget: "string"
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-              - name: "emailLink"
-                label: "Email link"
-                required: false
-                widget: "string"
-              - name: "link2"
-                label: "Link2"
-                required: false
-                widget: "string"
-          - name: "ctasection"
-            label: "Ctasection"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading (for a section)"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "phoneLink"
-                label: "Phone link"
-                required: false
-                widget: "string"
-              - name: "link"
-                label: "Link"
-                required: false
-                widget: "string"
-              - name: "emailLink"
-                label: "Email link"
-                required: false
-                widget: "string"
-              - name: "link2"
-                label: "Link2"
-                required: false
-                widget: "string"
-          - name: "page"
-            label: "Page"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-  - name: "layout"
-    label: "3. Menu and footer"
-    files:
-      - name: "header"
-        label: "Menu (top of every page)"
-        file: "src/content/layout/header.json"
-        format: "json"
-        fields:
-          - name: "logoContainerIncreasedSizeTo"
-            label: "Logo container increased size to"
-            required: false
-            widget: "object"
-            fields:
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
               - name: "image"
                 label: "Picture"
                 required: false
@@ -2025,53 +1336,207 @@ collections:
               - name: "imageAlt"
                 label: "What the picture shows (for screen readers)"
                 required: false
-                widget: "string"
-              - name: "label"
-                label: "Label"
-                required: false
-                widget: "string"
-              - name: "label2"
-                label: "Label2"
-                required: false
-                widget: "string"
-      - name: "footer"
-        label: "Footer (bottom of every page)"
-        file: "src/content/layout/footer.json"
-        format: "json"
-        fields:
-          - name: "quickLinks"
-            label: "Quick links"
-            required: false
-            widget: "list"
-            summary: "{{fields.name}}"
-            fields:
-              - name: "name"
-                label: "Name"
-                required: false
-                widget: "string"
-              - name: "href"
-                label: "Href"
-                required: false
-                widget: "string"
-          - name: "resources"
-            label: "Resources"
-            required: false
-            widget: "list"
-            summary: "{{fields.name}}"
-            fields:
-              - name: "name"
-                label: "Name"
-                required: false
-                widget: "string"
-              - name: "href"
-                label: "Href"
-                required: false
-                widget: "string"
-          - name: "logoContainer"
-            label: "Logo container"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "specialists"
+            label: "Specialists"
             required: false
             widget: "object"
             fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "text"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "text"
+          - name: "items"
+            label: "Bullet points (for a list)"
+            required: false
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - name: "slug"
+                label: "Slug"
+                required: false
+                widget: "string"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "short"
+                label: "Short"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "intro"
+                label: "Intro"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "does"
+                label: "Does"
+                required: false
+                widget: "list"
+                summary: "{{fields.en}}"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "forWho"
+                label: "For who"
+                required: false
+                widget: "list"
+                summary: "{{fields.en}}"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "outcome"
+                label: "Outcome"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+      - name: "page-training"
+        label: "Training programs"
+        file: "src/content/pages/training.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "description"
+                label: "Description (120 to 160 characters)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+          - name: "hero"
+            label: "Top banner"
+            required: false
+            widget: "object"
+            fields:
+              - name: "eyebrow"
+                label: "Eyebrow"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
               - name: "image"
                 label: "Picture"
                 required: false
@@ -2079,88 +1544,1571 @@ collections:
               - name: "imageAlt"
                 label: "What the picture shows (for screen readers)"
                 required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "approachTitle"
+            label: "Approach title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
                 widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "approach"
+            label: "Approach"
+            required: false
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "text"
                 label: "Text"
                 required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "programs"
+            label: "Programs"
+            required: false
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - name: "id"
+                label: "Id"
                 required: false
                 widget: "string"
-              - name: "text3"
-                label: "Text3"
+              - name: "image"
+                label: "Picture"
                 required: false
-                widget: "text"
-          - name: "quickLinksSection"
-            label: "Quick links section"
+                widget: "image"
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "summary"
+                label: "Summary"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "duration"
+                label: "Duration"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "audience"
+                label: "Audience"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "format"
+                label: "Format"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "objectives"
+                label: "Objectives"
+                required: false
+                widget: "list"
+                summary: "{{fields.en}}"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "topics"
+                label: "Topics"
+                required: false
+                widget: "list"
+                summary: "{{fields.en}}"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "outcome"
+                label: "Outcome"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+      - name: "page-policies"
+        label: "Policies & governance"
+        file: "src/content/pages/policies.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
             required: false
             widget: "object"
             fields:
-              - name: "subheading"
-                label: "Subheading"
+              - name: "title"
+                label: "Title"
                 required: false
-                widget: "string"
-          - name: "resourcesSection"
-            label: "Resources section"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "description"
+                label: "Description (120 to 160 characters)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+          - name: "hero"
+            label: "Top banner"
             required: false
             widget: "object"
             fields:
-              - name: "subheading"
-                label: "Subheading"
+              - name: "eyebrow"
+                label: "Eyebrow"
                 required: false
-                widget: "string"
-          - name: "contactInfo"
-            label: "Contact info"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+              - name: "imageAlt"
+                label: "What the picture shows (for screen readers)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "areasTitle"
+            label: "Areas title"
             required: false
             widget: "object"
             fields:
-              - name: "subheading"
-                label: "Subheading"
+              - name: "en"
+                label: "English"
                 required: false
                 widget: "string"
-              - name: "smallHeading"
-                label: "Small heading"
+              - name: "fr"
+                label: "Français (French)"
                 required: false
                 widget: "string"
+          - name: "areas"
+            label: "Areas"
+            required: false
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "text"
                 label: "Text"
                 required: false
-                widget: "text"
-              - name: "text2"
-                label: "Text2"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "items"
+                label: "Bullet points (for a list)"
                 required: false
-                widget: "string"
-              - name: "text3"
-                label: "Text3"
-                required: false
-                widget: "string"
-              - name: "text4"
-                label: "Text4"
-                required: false
-                widget: "string"
-              - name: "emailLink"
-                label: "Email link"
-                required: false
-                widget: "string"
-              - name: "link"
-                label: "Link"
-                required: false
-                widget: "string"
-          - name: "bottomFooter"
-            label: "Bottom footer"
+                widget: "list"
+                summary: "{{fields.en}}"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "stepsTitle"
+            label: "Steps title"
             required: false
             widget: "object"
             fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "steps"
+            label: "Steps"
+            required: false
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
               - name: "text"
                 label: "Text"
                 required: false
-                widget: "text"
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+      - name: "page-gallery"
+        label: "Gallery"
+        file: "src/content/pages/gallery.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "description"
+                label: "Description (120 to 160 characters)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+          - name: "hero"
+            label: "Top banner"
+            required: false
+            widget: "object"
+            fields:
+              - name: "eyebrow"
+                label: "Eyebrow"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+          - name: "categories"
+            label: "Category tabs"
+            required: false
+            widget: "list"
+            summary: "{{fields.label}}"
+            fields:
+              - name: "id"
+                label: "Id"
+                required: false
+                widget: "string"
+              - name: "label"
+                label: "Label"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "photos"
+            label: "Photos"
+            required: false
+            widget: "list"
+            summary: "{{fields.category}}"
+            fields:
+              - name: "src"
+                label: "Src"
+                required: false
+                widget: "image"
+              - name: "category"
+                label: "Category (id)"
+                required: false
+                widget: "string"
+              - name: "alt"
+                label: "Alt"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+      - name: "page-contact"
+        label: "Contact page"
+        file: "src/content/pages/contact.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "description"
+                label: "Description (120 to 160 characters)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+          - name: "hero"
+            label: "Top banner"
+            required: false
+            widget: "object"
+            fields:
+              - name: "eyebrow"
+                label: "Eyebrow"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "lead"
+                label: "Lead"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+          - name: "form"
+            label: "Form"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "name"
+                label: "Name"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "email"
+                label: "Email"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "phone"
+                label: "Phone (as shown)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "organization"
+                label: "Organization"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "service"
+                label: "Service"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "serviceOther"
+                label: "Service other"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "servicePolicies"
+                label: "Service policies"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "serviceTraining"
+                label: "Service training"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "language"
+                label: "Language"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "message"
+                label: "Message"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "send"
+                label: "Send"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "sending"
+                label: "Sending"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "success"
+                label: "Success"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "error"
+                label: "Error"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+          - name: "officesTitle"
+            label: "Offices title"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "mapLabel"
+            label: "Map label"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+      - name: "page-news"
+        label: "News page (sharing title)"
+        file: "src/content/pages/news.json"
+        format: "json"
+        fields:
+          - name: "seo"
+            label: "Seo"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "description"
+                label: "Description (120 to 160 characters)"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "image"
+                label: "Picture"
+                required: false
+                widget: "image"
+          - name: "eyebrow"
+            label: "Eyebrow"
+            required: false
+            widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
   - name: "settings"
-    label: "4. Site settings (contact, social media, Google)"
+    label: "3. Menu, footer and contact details"
     files:
+      - name: "ui"
+        label: "Menu, buttons and footer texts"
+        file: "src/content/ui.json"
+        format: "json"
+        fields:
+          - name: "nav"
+            label: "Nav"
+            required: false
+            widget: "object"
+            fields:
+              - name: "home"
+                label: "Home"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "about"
+                label: "About"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "aboutUs"
+                label: "About us"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "approach"
+                label: "Approach"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "sectors"
+                label: "Sectors"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "services"
+                label: "Services"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "allServices"
+                label: "All services"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "policies"
+                label: "Policies"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "training"
+                label: "Training"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "gallery"
+                label: "Gallery"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "news"
+                label: "News"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "contact"
+                label: "Contact"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "menu"
+                label: "Menu"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "close"
+                label: "Close"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "skip"
+                label: "Skip"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "language"
+                label: "Language"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "switchTo"
+                label: "Switch to"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "common"
+            label: "Common"
+            required: false
+            widget: "object"
+            fields:
+              - name: "learnMore"
+                label: "Learn more"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "allServices"
+                label: "All services"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "book"
+                label: "Book"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "call"
+                label: "Call"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "email"
+                label: "Email"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "whatWeDo"
+                label: "What we do"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "forWho"
+                label: "For who"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "outcome"
+                label: "Outcome"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "otherServices"
+                label: "Other services"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "duration"
+                label: "Duration"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "audience"
+                label: "Audience"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "format"
+                label: "Format"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "objectives"
+                label: "Objectives"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "topics"
+                label: "Topics"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "step"
+                label: "Step"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "viewGallery"
+                label: "View gallery"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "swipe"
+                label: "Swipe"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "readNews"
+                label: "Read news"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "photo"
+                label: "Photo"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "of"
+                label: "Of"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "prev"
+                label: "Prev"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "next"
+                label: "Next"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "closeViewer"
+                label: "Close viewer"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "all"
+                label: "All"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "backHome"
+                label: "Back home"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "notFoundTitle"
+                label: "Not found title"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "notFoundText"
+                label: "Not found text"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "frBanner"
+                label: "Fr banner"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+          - name: "footer"
+            label: "Footer"
+            required: false
+            widget: "object"
+            fields:
+              - name: "tagline"
+                label: "Tagline"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "text"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "text"
+              - name: "explore"
+                label: "Explore"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "services"
+                label: "Services"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "reach"
+                label: "Reach"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "hours"
+                label: "Hours"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "rights"
+                label: "Rights"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
       - name: "site"
-        label: "Contact details and social media links"
+        label: "Contact details, offices and social media"
         file: "src/content/site.json"
         format: "json"
         fields:
@@ -2198,69 +3146,63 @@ collections:
                 label: "Web address or picture"
                 required: false
                 widget: "string"
-              - name: "icon"
-                label: "Icon name"
-                required: false
-                hint: "Leave as it is unless adding a new network (Remix Icon name, e.g. ri-youtube-fill)."
-                widget: "string"
-      - name: "seo"
-        label: "Google and sharing: page titles, descriptions, pictures"
-        file: "src/content/seo.json"
-        format: "json"
-        fields:
-          - name: "site"
-            label: "Whole site (defaults)"
+          - name: "founded"
+            label: "Founded"
+            required: false
+            widget: "string"
+          - name: "phoneLink"
+            label: "Phone link"
+            required: false
+            widget: "string"
+          - name: "hours"
+            label: "Hours"
             required: false
             widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "formEndpoint"
+            label: "Form endpoint"
+            required: false
+            widget: "string"
+          - name: "offices"
+            label: "Offices"
+            required: false
+            widget: "list"
+            summary: "{{fields.name}}"
             fields:
               - name: "name"
                 label: "Name"
                 required: false
                 widget: "string"
-              - name: "url"
-                label: "Web address or picture"
+              - name: "street"
+                label: "Street"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "en"
+                    label: "English"
+                    required: false
+                    widget: "string"
+                  - name: "fr"
+                    label: "Français (French)"
+                    required: false
+                    widget: "string"
+              - name: "city"
+                label: "City"
                 required: false
                 widget: "string"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-              - name: "imageAlt"
-                label: "What the picture shows (for screen readers)"
+              - name: "region"
+                label: "Region"
                 required: false
                 widget: "string"
-              - name: "locale"
-                label: "Main language code"
+              - name: "postal"
+                label: "Postal"
                 required: false
                 widget: "string"
-              - name: "localeAlternate"
-                label: "Second language code"
-                required: false
-                widget: "string"
-          - name: "pages"
-            label: "Pages"
-            required: false
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - name: "path"
-                label: "Page address"
-                required: false
-                hint: "For example /about. Do not change."
-                widget: "string"
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-              - name: "description"
-                label: "Description (120 to 160 characters)"
-                required: false
-                widget: "text"
-              - name: "image"
-                label: "Picture"
-                required: false
-                widget: "image"
-              - name: "imageAlt"
-                label: "What the picture shows (for screen readers)"
-                required: false
-                widget: "text"

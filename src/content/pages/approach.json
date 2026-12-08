@@ -1,0 +1,190 @@
+{
+  "seo": {
+    "title": {
+      "en": "Our approach | Knowledge Without Borders",
+      "fr": "Notre approche | Connaissance Sans Frontières"
+    },
+    "description": {
+      "en": "How we work: support shaped by your context, evidence-based methods, four clear stages and delivery through workshops, seminars and coaching.",
+      "fr": "Notre façon de travailler : un soutien adapté à votre contexte, des méthodes fondées sur les données, quatre étapes claires et des ateliers et de l’accompagnement."
+    },
+    "image": "/media/photos/s-forum.webp"
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Our approach",
+      "fr": "Notre approche"
+    },
+    "title": {
+      "en": "Every organization is different. Our support is too.",
+      "fr": "Chaque organisme est unique. Notre soutien aussi."
+    },
+    "lead": {
+      "en": "We build capacity based on your context, your existing strengths, the task at hand, your challenges and the needs to address. No template plans, no jargon.",
+      "fr": "Nous renforçons les capacités en fonction de votre contexte, de vos forces actuelles, de la tâche à accomplir, de vos défis et des besoins à combler. Pas de plans tout faits, pas de jargon."
+    },
+    "image": "/media/photos/s-forum.webp",
+    "imageAlt": {
+      "en": "Participants listening at a professional forum",
+      "fr": "Des participants attentifs lors d’un forum professionnel"
+    }
+  },
+  "principlesTitle": {
+    "en": "What guides us",
+    "fr": "Ce qui nous guide"
+  },
+  "principles": [
+    {
+      "title": {
+        "en": "Context first",
+        "fr": "Le contexte d’abord"
+      },
+      "text": {
+        "en": "We start from who you are and what you already do well.",
+        "fr": "Nous partons de qui vous êtes et de ce que vous faites déjà bien."
+      }
+    },
+    {
+      "title": {
+        "en": "Evidence-based",
+        "fr": "Fondée sur les données"
+      },
+      "text": {
+        "en": "Academic rigour joined with field experience, so solutions are sound and usable.",
+        "fr": "La rigueur universitaire alliée à l’expérience terrain, pour des solutions solides et utilisables."
+      }
+    },
+    {
+      "title": {
+        "en": "Feasibility before effort",
+        "fr": "La faisabilité avant l’effort"
+      },
+      "text": {
+        "en": "We check readiness and viability before you invest time and money.",
+        "fr": "Nous vérifions l’état de préparation et la viabilité avant que vous n’investissiez temps et argent."
+      }
+    },
+    {
+      "title": {
+        "en": "Culturally sensitive",
+        "fr": "Sensible aux cultures"
+      },
+      "text": {
+        "en": "Support adapted to the cultural and community context of each partner.",
+        "fr": "Un soutien adapté au contexte culturel et communautaire de chaque partenaire."
+      }
+    },
+    {
+      "title": {
+        "en": "Accessible",
+        "fr": "Accessible"
+      },
+      "text": {
+        "en": "Flexible, cost-effective options for organizations of every size.",
+        "fr": "Des options souples et abordables pour les organismes de toute taille."
+      }
+    },
+    {
+      "title": {
+        "en": "Bilingual by design",
+        "fr": "Bilingue par nature"
+      },
+      "text": {
+        "en": "Every service in English and in French, from the first meeting to the final report.",
+        "fr": "Chaque service en français et en anglais, de la première rencontre au rapport final."
+      }
+    }
+  ],
+  "stepsTitle": {
+    "en": "Four stages, clearly paced",
+    "fr": "Quatre étapes, à un rythme clair"
+  },
+  "steps": [
+    {
+      "title": {
+        "en": "Consultation & assessment",
+        "fr": "Consultation et évaluation"
+      },
+      "time": {
+        "en": "1 to 2 weeks",
+        "fr": "1 à 2 semaines"
+      },
+      "text": {
+        "en": "Interviews, document review and an honest look at strengths, gaps and opportunities.",
+        "fr": "Entretiens, analyse documentaire et un regard honnête sur les forces, les lacunes et les possibilités."
+      }
+    },
+    {
+      "title": {
+        "en": "Planning & design",
+        "fr": "Planification et conception"
+      },
+      "time": {
+        "en": "2 to 3 weeks",
+        "fr": "2 à 3 semaines"
+      },
+      "text": {
+        "en": "A tailored plan with clear timelines and measurable outcomes.",
+        "fr": "Un plan sur mesure, avec des échéanciers clairs et des résultats mesurables."
+      }
+    },
+    {
+      "title": {
+        "en": "Implementation & training",
+        "fr": "Mise en œuvre et formation"
+      },
+      "time": {
+        "en": "Ongoing",
+        "fr": "En continu"
+      },
+      "text": {
+        "en": "We work alongside your team: training, system setup and guidance.",
+        "fr": "Nous travaillons aux côtés de votre équipe : formation, mise en place des systèmes et conseils."
+      }
+    },
+    {
+      "title": {
+        "en": "Monitoring & improvement",
+        "fr": "Suivi et amélioration"
+      },
+      "time": {
+        "en": "Quarterly",
+        "fr": "Chaque trimestre"
+      },
+      "text": {
+        "en": "Regular reviews track progress and adjust the course.",
+        "fr": "Des revues régulières mesurent les progrès et ajustent le tir."
+      }
+    }
+  ],
+  "deliveryTitle": {
+    "en": "How we deliver",
+    "fr": "Nos modes de prestation"
+  },
+  "delivery": [
+    {
+      "en": "Workshops",
+      "fr": "Ateliers"
+    },
+    {
+      "en": "Seminars",
+      "fr": "Séminaires"
+    },
+    {
+      "en": "Conferences",
+      "fr": "Conférences"
+    },
+    {
+      "en": "Individual coaching",
+      "fr": "Accompagnement individuel"
+    },
+    {
+      "en": "Group coaching",
+      "fr": "Accompagnement de groupe"
+    },
+    {
+      "en": "Hands-on support",
+      "fr": "Soutien pratique"
+    }
+  ]
+}

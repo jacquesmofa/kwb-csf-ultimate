@@ -1,0 +1,212 @@
+{
+  "nav": {
+    "home": {
+      "en": "Home",
+      "fr": "Accueil"
+    },
+    "about": {
+      "en": "About",
+      "fr": "À propos"
+    },
+    "aboutUs": {
+      "en": "Who we are",
+      "fr": "Qui sommes-nous"
+    },
+    "approach": {
+      "en": "Our approach",
+      "fr": "Notre approche"
+    },
+    "sectors": {
+      "en": "Sectors we serve",
+      "fr": "Secteurs desservis"
+    },
+    "services": {
+      "en": "Services",
+      "fr": "Services"
+    },
+    "allServices": {
+      "en": "All services",
+      "fr": "Tous les services"
+    },
+    "policies": {
+      "en": "Policies & governance",
+      "fr": "Politiques et gouvernance"
+    },
+    "training": {
+      "en": "Training",
+      "fr": "Formation"
+    },
+    "gallery": {
+      "en": "Gallery",
+      "fr": "Galerie"
+    },
+    "news": {
+      "en": "News",
+      "fr": "Actualités"
+    },
+    "contact": {
+      "en": "Contact us",
+      "fr": "Nous joindre"
+    },
+    "menu": {
+      "en": "Menu",
+      "fr": "Menu"
+    },
+    "close": {
+      "en": "Close",
+      "fr": "Fermer"
+    },
+    "skip": {
+      "en": "Skip to content",
+      "fr": "Aller au contenu"
+    },
+    "language": {
+      "en": "Language",
+      "fr": "Langue"
+    },
+    "switchTo": {
+      "en": "Lire en français",
+      "fr": "Read in English"
+    }
+  },
+  "common": {
+    "learnMore": {
+      "en": "Learn more",
+      "fr": "En savoir plus"
+    },
+    "allServices": {
+      "en": "See all services",
+      "fr": "Voir tous les services"
+    },
+    "book": {
+      "en": "Book a consultation",
+      "fr": "Réserver une consultation"
+    },
+    "call": {
+      "en": "Call us",
+      "fr": "Appelez-nous"
+    },
+    "email": {
+      "en": "Email us",
+      "fr": "Écrivez-nous"
+    },
+    "whatWeDo": {
+      "en": "What we do",
+      "fr": "Ce que nous faisons"
+    },
+    "forWho": {
+      "en": "Who it is for",
+      "fr": "Pour qui"
+    },
+    "outcome": {
+      "en": "What you leave with",
+      "fr": "Ce que vous obtenez"
+    },
+    "otherServices": {
+      "en": "Other services",
+      "fr": "Autres services"
+    },
+    "duration": {
+      "en": "Duration",
+      "fr": "Durée"
+    },
+    "audience": {
+      "en": "For",
+      "fr": "Public"
+    },
+    "format": {
+      "en": "Format",
+      "fr": "Format"
+    },
+    "objectives": {
+      "en": "Objectives",
+      "fr": "Objectifs"
+    },
+    "topics": {
+      "en": "Topics",
+      "fr": "Thèmes"
+    },
+    "step": {
+      "en": "Step",
+      "fr": "Étape"
+    },
+    "viewGallery": {
+      "en": "Open the gallery",
+      "fr": "Voir la galerie"
+    },
+    "swipe": {
+      "en": "Swipe to see more",
+      "fr": "Glissez pour voir la suite"
+    },
+    "readNews": {
+      "en": "Read the announcement",
+      "fr": "Lire l’annonce"
+    },
+    "photo": {
+      "en": "Photo",
+      "fr": "Photo"
+    },
+    "of": {
+      "en": "of",
+      "fr": "sur"
+    },
+    "prev": {
+      "en": "Previous photo",
+      "fr": "Photo précédente"
+    },
+    "next": {
+      "en": "Next photo",
+      "fr": "Photo suivante"
+    },
+    "closeViewer": {
+      "en": "Close the photo",
+      "fr": "Fermer la photo"
+    },
+    "all": {
+      "en": "All",
+      "fr": "Toutes"
+    },
+    "backHome": {
+      "en": "Back to the home page",
+      "fr": "Retour à l’accueil"
+    },
+    "notFoundTitle": {
+      "en": "This page does not exist",
+      "fr": "Cette page n’existe pas"
+    },
+    "notFoundText": {
+      "en": "The link may be old or mistyped. Everything we do is one click away below.",
+      "fr": "Le lien est peut-être ancien ou mal saisi. Tout ce que nous faisons se trouve ci-dessous."
+    },
+    "frBanner": {
+      "en": "This site is also in French.",
+      "fr": "Ce site est aussi en anglais."
+    }
+  },
+  "footer": {
+    "tagline": {
+      "en": "A bilingual capacity-building firm based in Etobicoke, Toronto. Since November 2018 we help non-profits, businesses and individuals plan, fund, manage and grow, in English and in French.",
+      "fr": "Une firme bilingue de renforcement des capacités établie à Etobicoke, Toronto. Depuis novembre 2018, nous aidons les organismes à but non lucratif, les entreprises et les particuliers à planifier, financer, gérer et croître, en anglais et en français."
+    },
+    "explore": {
+      "en": "Explore",
+      "fr": "Explorer"
+    },
+    "services": {
+      "en": "Services",
+      "fr": "Services"
+    },
+    "reach": {
+      "en": "Reach us",
+      "fr": "Nous joindre"
+    },
+    "hours": {
+      "en": "Monday to Friday, 9 am to 5 pm",
+      "fr": "Du lundi au vendredi, de 9 h à 17 h"
+    },
+    "rights": {
+      "en": "All rights reserved.",
+      "fr": "Tous droits réservés."
+    }
+  }
+}

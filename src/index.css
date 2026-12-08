@@ -1,101 +1,115 @@
 @import "tailwindcss";
 
-/* Critical CSS - Above the fold styles */
+/*
+ * Knowledge Without Borders: design tokens (see brand-dna.md)
+ * ink = authority, cobalt = the logo's blue, ember = action, parchment = warmth of a printed page.
+ */
+@theme {
+  --color-ink: #0b1d31;
+  --color-ink-2: #14304f;
+  --color-cobalt: #1170b8;
+  --color-cobalt-deep: #0d5a95;
+  --color-sky: #d9e9f6;
+  --color-ember: #c4441e;
+  --color-ember-deep: #a63816;
+  --color-ember-soft: #fbe3d8;
+  --color-parchment: #f6f2ea;
+  --color-sand: #e9e1d2;
+  --color-line: #d8cfbf;
+  --color-muted: #55606d;
+
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
-  
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 6rem; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
   body {
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    line-height: 1.6;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background: var(--color-parchment);
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
   }
-  
-  /* Prevent layout shift */
-  img {
-    max-width: 100%;
-    height: auto;
-  }
-  
-  /* Optimize font loading */
-  .font-playfair {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-display: swap;
-  }
-  
-  .font-inter {
-    font-family: 'Inter', system-ui, sans-serif;
-    font-display: swap;
-  }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  img { display: block; max-width: 100%; height: auto; }
+  :focus-visible { outline: 3px solid var(--color-ember); outline-offset: 3px; border-radius: 4px; }
+  ::selection { background: var(--color-cobalt); color: white; }
 }
 
-/* Performance optimizations */
-@layer utilities {
-  .will-change-transform {
-    will-change: transform;
-  }
-  
-  .will-change-opacity {
-    will-change: opacity;
-  }
-  
-  /* Lazy loading optimization */
-  .lazy-load {
-    opacity: 0;
-    transition: opacity 0.3s ease-in-out;
-  }
-  
-  .lazy-load.loaded {
-    opacity: 1;
-  }
-  
-  /* Reduce motion for accessibility and performance */
-  @media (prefers-reduced-motion: reduce) {
-    * {
-      animation-duration: 0.01ms !important;
-      animation-iteration-count: 1 !important;
-      transition-duration: 0.01ms !important;
-    }
-  }
-}
-
-/* Component optimizations */
 @layer components {
-  .btn-primary {
-    @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200 whitespace-nowrap cursor-pointer;
+  .wrap { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1.25rem; }
+  @media (min-width: 768px) { .wrap { padding-inline: 2rem; } }
+
+  /* Eyebrow: small uppercase label with the film-strip tick */
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: .6rem;
+    font-family: var(--font-display); font-size: .74rem; font-weight: 600;
+    letter-spacing: .16em; text-transform: uppercase; color: var(--color-cobalt-deep);
   }
-  
-  .btn-secondary {
-    @apply border-2 border-white text-white hover:bg-white hover:text-blue-600 font-medium py-3 px-6 rounded-lg transition-all duration-200 whitespace-nowrap cursor-pointer;
-  }
-  
-  .card-hover {
-    @apply transition-transform duration-200 hover:scale-105 will-change-transform;
-  }
-  
-  .gradient-bg {
-    @apply bg-gradient-to-r from-blue-600 to-purple-700;
-  }
+  .eyebrow::before { content: ""; width: 1.6rem; height: .55rem; background:
+    radial-gradient(circle, currentColor 0 1.6px, transparent 2px) 0 50% / .55rem .55rem repeat-x; }
+  .on-dark .eyebrow { color: #9cc8ec; }
+
+  /* The bilingual echo under every page title: the other language, quietly present */
+  .echo { font-family: var(--font-display); font-weight: 300; color: var(--color-muted); letter-spacing: -0.01em; }
+  .echo::before { content: attr(data-lang); display: inline-block; margin-right: .6rem; padding: .05rem .4rem; border: 1px solid currentColor;
+    border-radius: 4px; font-size: .62em; font-weight: 600; letter-spacing: .08em; vertical-align: .25em; }
+  .on-dark .echo { color: #a9b9cb; }
+
+  .btn { display: inline-flex; align-items: center; gap: .55rem; border-radius: 999px; padding: .85rem 1.4rem;
+    font-family: var(--font-display); font-weight: 600; font-size: .95rem; line-height: 1;
+    transition: background-color .2s, color .2s, transform .2s var(--ease-out-quint), box-shadow .2s; }
+  .btn:active { transform: translateY(1px); }
+  .btn-ember { background: var(--color-ember); color: #fff; box-shadow: 0 8px 24px -10px rgb(196 68 30 / .7); }
+  .btn-ember:hover { background: var(--color-ember-deep); }
+  .btn-ghost { border: 1.5px solid currentColor; }
+  .btn-ghost:hover { background: var(--color-ink); color: #fff; border-color: var(--color-ink); }
+  .on-dark .btn-ghost:hover { background: #fff; color: var(--color-ink); border-color: #fff; }
+
+  /* Film-strip perforations, taken from the globe in the logo */
+  .perfs { height: 14px; background:
+    radial-gradient(ellipse 5px 3.5px at 50% 50%, var(--perf, var(--color-parchment)) 98%, transparent 100%) 0 50% / 18px 14px repeat-x,
+    var(--strip, var(--color-ink)); }
+  .film { position: relative; }
+  .film::before, .film::after { content: ""; position: absolute; left: 0; right: 0; height: 14px; z-index: 2; background:
+    radial-gradient(ellipse 5px 3.5px at 50% 50%, rgb(255 255 255 / .9) 98%, transparent 100%) 0 50% / 18px 14px repeat-x, var(--color-ink); }
+  .film::before { top: 0; } .film::after { bottom: 0; }
+
+  .card-lift { transition: transform .35s var(--ease-out-quint), box-shadow .35s var(--ease-out-quint); }
+  .card-lift:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -24px rgb(11 29 49 / .35); }
+
+  .snap-row { display: grid; grid-auto-flow: column; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain; scrollbar-width: none; padding-bottom: .25rem; -webkit-overflow-scrolling: touch; }
+  .snap-row::-webkit-scrollbar { display: none; }
+  .snap-row > * { scroll-snap-align: start; }
+
+  .prose-kwb p + p { margin-top: 1.1rem; }
 }
 
-/* Critical path CSS for immediate rendering */
-.header-nav {
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
+/* Reveal on scroll (only once JavaScript is running, and never for reduced motion) */
+.js [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .8s var(--ease-out-quint), transform .8s var(--ease-out-quint); transition-delay: var(--d, 0ms); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js [data-reveal] { opacity: 1; transform: none; transition: none; } }
 
-/* Optimize image loading */
-.hero-image {
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  will-change: transform;
-}
+/* Marquee of services in both languages */
+.marquee { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }
 
-/* Smooth scrolling for internal links */
-html {
-  scroll-padding-top: 80px;
-}
+/* Scroll progress bar */
+.progress { transform-origin: 0 50%; transform: scaleX(var(--p, 0)); }
+
+/* Hover image reveal on the services index (desktop) */
+.idx-row .idx-img { opacity: 0; transform: scale(.94) rotate(-2deg); transition: opacity .35s, transform .5s var(--ease-out-quint); }
+.idx-row:hover .idx-img, .idx-row:focus-within .idx-img { opacity: 1; transform: none; }
+
+.columns-gallery { columns: 2 160px; column-gap: .75rem; }
+@media (min-width: 768px) { .columns-gallery { columns: 3 220px; column-gap: 1rem; } }
+@media (min-width: 1200px) { .columns-gallery { columns: 4 240px; } }

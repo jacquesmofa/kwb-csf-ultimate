@@ -1,20 +1,21 @@
 {
-  "name": "react",
+  "name": "kwb-csf",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/social-pages.mjs",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr --emptyOutDir && node scripts/prerender.mjs",
     "preview": "vite preview",
     "cms:config": "node scripts/cms-config.mjs",
-    "cms:check": "node scripts/cms-config.mjs --check"
+    "cms:check": "node scripts/cms-config.mjs --check",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json"
   },
   "dependencies": {
+    "@fontsource/public-sans": "^5.3.1",
+    "@fontsource/sora": "^5.3.1",
     "@tailwindcss/postcss": "^4.1.18",
     "autoprefixer": "^10.4.23",
-    "i18next-browser-languagedetector": "^8.2.0",
-    "i18next-http-backend": "^3.0.2",
     "postcss": "^8.5.6",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -28,14 +29,12 @@
     "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.4",
-    "gh-pages": "^6.1.0",
-    "i18next": "^23.7.18",
-    "react-i18next": "^14.0.1",
     "react-router-dom": "^6.21.3",
     "terser": "^5.48.0",
-    "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
-    "unplugin-auto-import": "^0.17.3",
     "vite": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
