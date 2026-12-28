@@ -33,7 +33,6 @@ export function Gallery() {
               <li key={s.src} className="mb-3 break-inside-avoid md:mb-4">
                 <button type="button" onClick={() => setView(i)} className="group relative block w-full overflow-hidden rounded-2xl bg-sand text-left">
                   <Photo src={s.src} alt={s.alt} sizes="(min-width:1200px) 24vw, (min-width:768px) 32vw, 50vw" className="w-full transition-transform duration-700 group-hover:scale-[1.04]" />
-                  <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 to-transparent p-3 pt-10 text-sm text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">{s.alt}</span>
                 </button>
               </li>
             ))}

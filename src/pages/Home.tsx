@@ -254,7 +254,6 @@ export default function Home() {
             {shots.map((s, i) => (
               <button key={s.src} type="button" onClick={() => setView(i)} className="group relative overflow-hidden rounded-2xl text-left">
                 <Photo src={s.src} alt={s.alt} sizes="272px" className="aspect-[3/4] w-full object-cover transition-transform duration-700 group-hover:scale-105" />
-                <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 to-transparent p-4 pt-12 text-sm text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">{s.alt}</span>
                 <span className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full bg-white/85 text-ink opacity-0 transition-opacity group-hover:opacity-100"><Icon name="expand" className="w-4 h-4" /></span>
               </button>
             ))}
